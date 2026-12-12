@@ -1,0 +1,1780 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation for the Liquid LSD real-time graphics and audio workstation.">
+      
+      
+      
+        <link rel="canonical" href="https://liquid-lsd.greenjon.com/docs/user_guide/modulation/">
+      
+      
+        <link rel="prev" href="../visual_sources/">
+      
+      
+        <link rel="next" href="../presets_and_library/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Modulation - Liquid LSD</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/docs-clips.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="dark" data-md-color-primary="teal" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#modulation" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Liquid LSD" class="md-header__button md-logo" aria-label="Liquid LSD" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Liquid LSD
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Modulation
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="dark" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/greenjon/liquid-lsd" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Liquid LSD" class="md-nav__button md-logo" aria-label="Liquid LSD" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Liquid LSD
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/greenjon/liquid-lsd" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../getting_started/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Guide
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    User Guide
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../your_workspace/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your Workspace
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../visual_sources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual Sources
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modulation
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modulation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#the-cv-grid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The CV Grid
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The CV Grid">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#columns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Columns
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#audio-modulation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Audio Modulation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Audio Modulation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#frequency-bands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frequency bands
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#detection-modes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Detection modes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#response-profiles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Response profiles
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-oscilloscope" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The oscilloscope
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#range-min-max" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Range (Min / Max)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#invert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Invert
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-audio-hardware-panel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Audio Hardware panel
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lfo-modulation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LFO Modulation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="LFO Modulation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#primary-lfo-lfo-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Primary LFO (LFO 1)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#secondary-modulator-lfo-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Secondary Modulator (LFO 2)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-sequencer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step Sequencer
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Step Sequencer">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-step-editor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The step editor
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pattern-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pattern tools
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#timing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Timing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#glide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Glide
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#range" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Range
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-modulation-range" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Modulation Range
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#modulation-operators" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modulation Operators
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#shortcuts-power-user-tips" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Shortcuts &amp; Power-User Tips
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Shortcuts &amp; Power-User Tips">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-values-are-shown" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How values are shown
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stepped-parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Stepped parameters
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#adjusting-values-without-clicking" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adjusting values without clicking
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edit-shortcuts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Edit shortcuts
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../presets_and_library/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presets & Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../output_and_recording/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Output & Recording
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../performance_controls/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Performance Controls
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../macros_and_rack/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Macro Controls & the Perform View
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hardware/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hardware Control
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../web_broadcast/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Web Broadcast
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cli_usage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command Line Usage & Startup Options
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../licenses/SHADERS_LICENSE.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Licenses & Credits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#the-cv-grid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The CV Grid
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The CV Grid">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#columns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Columns
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#audio-modulation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Audio Modulation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Audio Modulation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#frequency-bands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Frequency bands
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#detection-modes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Detection modes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#response-profiles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Response profiles
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-oscilloscope" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The oscilloscope
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#range-min-max" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Range (Min / Max)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#invert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Invert
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-audio-hardware-panel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Audio Hardware panel
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lfo-modulation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LFO Modulation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="LFO Modulation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#primary-lfo-lfo-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Primary LFO (LFO 1)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#secondary-modulator-lfo-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Secondary Modulator (LFO 2)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step-sequencer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step Sequencer
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Step Sequencer">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-step-editor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The step editor
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pattern-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pattern tools
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#timing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Timing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#glide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Glide
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#range" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Range
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-modulation-range" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Modulation Range
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#modulation-operators" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modulation Operators
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#shortcuts-power-user-tips" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Shortcuts &amp; Power-User Tips
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Shortcuts &amp; Power-User Tips">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-values-are-shown" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How values are shown
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stepped-parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Stepped parameters
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#adjusting-values-without-clicking" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adjusting values without clicking
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edit-shortcuts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Edit shortcuts
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="modulation">Modulation</h1>
+<p>Modulation is how you make your visuals react to music, touch, MIDI, oscillators, or a sequencer. Instead of just setting parameters to fixed values, you connect them to live signals — audio energy, LFOs, step patterns, or MIDI knobs — and let those signals drive what's happening on screen.</p>
+<div class="tour-clips">
+<p class="tour-clips-head">Watch: <strong>Modulation</strong> &mdash; <a href="../../../tour/">open the guided tour</a></p>
+<div class="tour-clips-grid">
+<figure><video controls muted loop playsinline preload="none" poster="https://www.spaz.org/~gj/liquid-lsd-files/modulation/grid.jpg" src="https://www.spaz.org/~gj/liquid-lsd-files/modulation/grid.mp4"></video><figcaption><a href="../../../tour/#modulation/grid">The modulation grid</a></figcaption></figure>
+<figure><video controls muted loop playsinline preload="none" poster="https://www.spaz.org/~gj/liquid-lsd-files/modulation/lfo.jpg" src="https://www.spaz.org/~gj/liquid-lsd-files/modulation/lfo.mp4"></video><figcaption><a href="../../../tour/#modulation/lfo">LFO</a></figcaption></figure>
+<figure><video controls muted loop playsinline preload="none" poster="https://www.spaz.org/~gj/liquid-lsd-files/modulation/audio.jpg" src="https://www.spaz.org/~gj/liquid-lsd-files/modulation/audio.mp4"></video><figcaption><a href="../../../tour/#modulation/audio">Audio</a></figcaption></figure>
+<figure><video controls muted loop playsinline preload="none" poster="https://www.spaz.org/~gj/liquid-lsd-files/modulation/seq.jpg" src="https://www.spaz.org/~gj/liquid-lsd-files/modulation/seq.mp4"></video><figcaption><a href="../../../tour/#modulation/seq">Step sequencer</a></figcaption></figure>
+<figure><video controls muted loop playsinline preload="none" poster="https://www.spaz.org/~gj/liquid-lsd-files/modulation/combine.jpg" src="https://www.spaz.org/~gj/liquid-lsd-files/modulation/combine.mp4"></video><figcaption><a href="../../../tour/#modulation/combine">Muting and combining</a></figcaption></figure>
+</div>
+</div>
+
+<hr />
+<h2 id="the-cv-grid">The CV Grid</h2>
+<p>The CV grid is the middle column of <strong>Edit</strong> (click a row's gear in the Perform view). It's a matrix:</p>
+<ul>
+<li><strong>Rows</strong> = visual parameters (Lobes, Zoom, Hue, Feedback Decay, etc.)</li>
+<li><strong>Columns</strong> = modulation sources (manual value, MIDI, LFO, Sequencer, Audio)</li>
+</ul>
+<p>Click any cell at the intersection of a parameter and a source type to configure that connection. Active cells show an animated readout knob so you can see the live signal at a glance.</p>
+<p>The side rail on the left (<code>[MST] [OUT] [A] [B] [BG] [PV]</code>) switches between the master levels and clock controls, the output stage and the decks; the section tabs above the grid switch between a deck's source (<code>SRC</code>) and its <code>FX</code> chain, the output stage's <code>FX</code> / <code>TRANS</code>, or the MST tab's <code>LEVELS</code> / <code>CTRL</code>. The selected cell's details appear in the Modulation column on the right.</p>
+<h3 id="columns">Columns</h3>
+<p>Each column is colour-coded:</p>
+<ul>
+<li><strong>VAL</strong> (mint cyan) — The manual base value, plus range limits and a reset button.</li>
+<li><strong>MIDI</strong> (violet) — Hardware MIDI controller assignments.</li>
+<li><strong>LFO</strong> (sky blue) — Low-frequency oscillators.</li>
+<li><strong>SEQ</strong> (lime green) — Step sequencer.</li>
+<li><strong>AUD</strong> (amber) — Audio modulation.</li>
+</ul>
+<p>You can hide columns you're not using via the <strong>⋮</strong> kebab menu, positioned just left of the <strong>VAL</strong> column header and aligned with the row action buttons below it. That menu also shows warnings if a loaded preset uses modulators that are currently hidden or offline, with a one-click <strong>Turn On Needed Columns</strong> button to sort it out.</p>
+<hr />
+<h2 id="audio-modulation">Audio Modulation</h2>
+<p>Clicking an <strong>AUD</strong> cell opens the audio modulator config. Each parameter has two independent audio slots (Audio 1 and Audio 2), shown one above the other, each with its own power button. Turning one on or off leaves the other alone; clearing Audio 1 empties it without moving Audio 2 up.</p>
+<p><strong>Auto Gain:</strong> audio signals are always normalized against each band's own level over the last 20 seconds or so, so a modulator behaves the same whether the feed is quiet or hot; you don't set it up. It keeps the music's shape: during a breakdown it holds on to the level from before, so the breakdown looks calm for as long as it lasts and the drop hits, and when a quieter or louder song settles in it adopts that as the new normal. To make the picture follow the music more or less, use <strong>Audio Response</strong> (below). <strong>Input Trim</strong> (Preferences &gt; Audio Hardware) is only for setting up the input: raise it if the panel says the input is too quiet for beat detection. See <a href="#the-audio-hardware-panel">The Audio Hardware panel</a>.</p>
+<p><strong>Built-in responses:</strong> most stock sources, every stock effect and every stock transition but Linear Crossfade ship with audio and beat modulators already wired on their key parameters: one running, and one or two alternates sitting bypassed in the same row, so you switch an alternate on (and the running one off) by clicking its AUD or LFO cell. They are ordinary modulators, so edit or delete them freely. To make everything that follows the music move more or less, use <strong>Preferences &gt; Audio Hardware &gt; Audio Response</strong> (0% = nothing follows the music, 100% = as tuned, up to 200%); it scales the audio signals themselves, so it applies to built-in and hand-made audio modulators alike, and leaves LFOs and the beat alone. A default you saved yourself replaces the built-in response, and a preset that stores its own parameters replaces it too. On an effect, a response on the parameter its main knob (Metaknob) drives multiplies rather than adds (MUL), so an effect turned down to zero stays off and turning it up makes the hits bigger too. The stock FX chains carry the built-in effect responses; a chain you saved yourself keeps the parameters it stored. A transition's response only plays during a fade (with the crossfader fully on A or B the visible deck is shown as is), and the stock transition presets carry the same responses. Luminous Flash's Spread and Film Burn's Burn Spread have none on purpose: pushed above about 45% they make the picture pop the moment a fade starts.</p>
+<p><strong>Breakdowns and drops:</strong> every stock source also runs a Section <strong>Energy</strong> modulator (its breakdown look) and a Section <strong>Drop</strong> modulator (one hit on the drop), on top of its other responses; see Section below. Effects are more sparing, because they sit on a source that already reacts: Bloom, Anamorphic Streak, Radial Blur, Kaleidoscope, Pinch/Bulge and Vortex Swirl hit on the drop, and Bloom (softer, wider glow) and Fluid Smear (melts further) change in a breakdown. Every other effect except Invert and Luma Key has a drop hit sitting bypassed, ready to switch on. Transitions have none: they only show during a fade, which rarely meets a drop.</p>
+<p><strong>Built-in random ranges:</strong> every stock shader source also ships with a random range (the <strong>Initial Range</strong> slider with its dice on) on the parameters that change its look: types, colour modes and palettes, twists, folds, sizes, glow, hue and saturation. The deck die rolls new values inside them, and the deck's <strong>Rand</strong> control fades from one roll to the next. Put an LFO (a triangle, say) on Rand for an endless glide: each time it reaches the top or the bottom a fresh roll becomes the next destination, so A fades to B, B to C and so on. Its Min/Max must span the whole 0 to 100%, or it turns back before an end and fades between the same two rolls. Controls that decide whether the picture is watchable at all (Brightness, Quality, reseed triggers) have none. Each range stops short of the parameter's limit by the reach of its running audio or LFO response, so a roll never leaves the response pressed against a limit. Stepped parameters (types, modes, palettes, side counts) give every step an equal chance and switch halfway through a Rand fade rather than stepping through the values in between. A parameter a macro knob drives takes part too: the roll moves the knob. <strong>Ctrl+Z</strong> after a roll puts the values and knob positions back. Like the audio responses, a default you saved yourself or a preset that stores its own parameters replaces the ranges.</p>
+<p>Stock <strong>effects</strong> and <strong>transitions</strong> ship random ranges the same way. The deck die and Rand roll the effects in that deck's chain along with its source (the whole-rig die and Rand All also roll the Master FX chain). An effect's main knob, its Metaknob, is never rolled: it says how much of the effect you get, so the roll changes the effect's look (angle, segments, centre, palette, mode) and leaves the amount to you. Invert and Luma Key have nothing else to roll. The transition die on the Transitions row rolls only the transition's ranged inputs, inside their ranges, and its TRANS knobs move with it; Rand All rolls the transition too. Every transition range is kept low enough that nothing shows with the crossfader at rest. The stock FX chains carry the ranges too; a chain you saved yourself keeps what it stored.</p>
+<h3 id="frequency-bands">Frequency bands</h3>
+<table>
+<thead>
+<tr>
+<th>Band</th>
+<th>What it tracks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AMP</td>
+<td>Full-spectrum energy</td>
+</tr>
+<tr>
+<td>BASS</td>
+<td>Low end — kick drums, sub-bass (below ~150 Hz)</td>
+</tr>
+<tr>
+<td>MID</td>
+<td>Midrange — vocals, snare body, lead synths (~1 kHz)</td>
+</tr>
+<tr>
+<td>HI-MID</td>
+<td>Upper mids — snare crack, vocal edge, guitars (~2-5 kHz)</td>
+</tr>
+<tr>
+<td>HIGH</td>
+<td>Top end — hi-hats, cymbals, texture (above ~5 kHz)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="detection-modes">Detection modes</h3>
+<ul>
+<li><strong>Continuous</strong> — Tracks the ongoing energy level of the band. Good for sustained movement, breathing dynamics, amplitude-following effects.</li>
+<li><strong>Transient</strong> — Fires on drum hits and attacks that stand out from what the band has just been doing, so it is sharp and percussive. A sustained bass note doesn't trigger it, and a kick on top of one does. Great for flashes, jumps or snaps on drum hits.</li>
+<li><strong>Section</strong> — Follows the shape of the song instead of its beats. Pick a signal:</li>
+<li><strong>Energy</strong> compares how loud the music is now with the last 20 seconds or so. It rests in the middle of the range during normal playing, sinks toward Min in a breakdown and stays there until the drop, and rises toward Max when the song gets louder. Use it to calm things down in a breakdown (smaller, slower, darker) and open them up when the music builds.</li>
+<li><strong>Bass, Mid, Hi-Mid and High Energy</strong> do the same for one band, so a look can follow the hats coming in or the bass leaving, whatever the rest of the mix is doing. A band with nothing in it stays in the middle.</li>
+<li><strong>Drop</strong> jumps to Max when a breakdown ends with the bass coming back, then falls back to Min over 4 bars. Use it for one big hit on the drop: a flash, a zoom punch, an effect swept in. The drop is detected about half a second after the bass comes back (two loud kicks in a row), and the hit is dated back to that beat, so it starts slightly decayed but in time with the music.</li>
+</ul>
+<p>Section signals need about 20 seconds of music before they react. They are not scaled by Audio Response and have no response profile (they're already smooth), so only the range applies. A breakdown has to last at least 4 seconds before its end counts as a drop.</p>
+<p>Every stock source ships with one Energy and one Drop modulator already running (for example "breakdown drains colour" on Saturation and "drop surge" on Flight Speed), and so do a few effects (see Built-in responses above). They sit next to the parameter's other modulators; bypass one to turn it off.</p>
+<h3 id="response-profiles">Response profiles</h3>
+<p>These control how quickly the signal rises and falls:</p>
+<table>
+<thead>
+<tr>
+<th>Profile</th>
+<th>Attack / decay</th>
+<th>Character</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Instant (Raw / 1-Frame)</td>
+<td>0 / 0 ms</td>
+<td>No smoothing — raw and jittery.</td>
+</tr>
+<tr>
+<td>Strobe / Snap</td>
+<td>0 / 35 ms</td>
+<td>Immediate attack, fast release. Good for fast percussive tracks.</td>
+</tr>
+<tr>
+<td>Punchy (Accent)</td>
+<td>5 / 150 ms</td>
+<td>Slight attack, medium release. Captures rhythm cleanly.</td>
+</tr>
+<tr>
+<td>Smooth Swell</td>
+<td>40 / 400 ms</td>
+<td>Slower attack, long release. Peaks become gentle pulses.</td>
+</tr>
+<tr>
+<td>Slow Bloom</td>
+<td>100 / 900 ms</td>
+<td>Gradual rise, lingering tail.</td>
+</tr>
+<tr>
+<td>Ambient Drift</td>
+<td>250 / 1800 ms</td>
+<td>Long, fluid swells. Ideal for ambient or drone music.</td>
+</tr>
+<tr>
+<td>Custom…</td>
+<td>your own</td>
+<td>Set your own attack and decay times.</td>
+</tr>
+</tbody>
+</table>
+<p>Selecting <strong>Custom</strong> inherits the timings from whatever profile was active before, so you can fine-tune from a sensible starting point.</p>
+<h3 id="the-oscilloscope">The oscilloscope</h3>
+<p>The oscilloscope shows two traces: the raw audio energy (faint ghost trace) and the smoothed follower output (solid line). This makes it easy to see how the profile is shaping the signal before it reaches your parameter.</p>
+<h3 id="range-min-max">Range (Min / Max)</h3>
+<p>The dual-handled range slider at the bottom sets the floor and ceiling of the modulation output. For example, if you want bass energy to push Lobes between 3 and 8, set Min to 3 and Max to 8.</p>
+<p>Min and Max are measured from the parameter's set value, and moving one never moves the other. Audio sources only push upward from silence, so Min is the resting offset and Max is the loudest peak. Section <strong>Energy</strong> is the exception: it swings both ways, so it rests halfway between Min and Max, with Min the depth of a breakdown and Max a much louder passage.</p>
+<p>The range row works the same on every modulator (audio, LFO, step sequencer, MIDI); see <a href="#the-modulation-range">The Modulation Range</a> below for sliding it, Base and Amount, and how its dice rolls.</p>
+<h3 id="invert">Invert</h3>
+<p><strong>Invert</strong> (just above the range) flips the signal: silence drives the parameter to Max and loud hits pull it toward Min. Inverted Section <strong>Energy</strong> rises in a breakdown and sinks when the song gets louder; inverted <strong>Drop</strong> dips on the drop and recovers over 4 bars. The response profile still sets how fast it reacts, so with Punchy the parameter drops on each kick and eases back up.</p>
+<p>On <strong>MUL</strong>, an inverted modulator ducks the parameter on every hit, like sidechain pumping: for example, Brightness that dims a little on each kick. Two parameters on the same band, one inverted, move in opposite directions. With no audio at all (input muted, stream stopped), an inverted modulator sits at Max, so the parameter can look stuck until the music comes back.</p>
+<h3 id="the-audio-hardware-panel">The Audio Hardware panel</h3>
+<p><strong>Preferences → Audio Hardware</strong> (<code>Ctrl+P</code> opens Preferences) is where the audio comes in and where you can watch what the modulators hear.</p>
+<ul>
+<li><strong>Device and routing</strong> — <strong>Enable Audio Engine</strong>, the <strong>Audio Backend</strong> (Auto tries JACK first and falls back to Java Sound), the <strong>Input Hardware Device</strong> (greyed out while JACK / PipeWire manages capture; the refresh button rescans in the background, showing "Scanning for devices..." meanwhile) and <strong>Channel Routing</strong> (Mix L + R, Left Only or Right Only).</li>
+<li><strong>Input Trim</strong> (0 to 10×, default 1×) and, where the system allows it, <strong>System Volume</strong> (the system's own recording level; the label shows <code>[MUTED]</code> when it is muted). Both are for setting up the input so beat detection hears enough. They don't change how much the picture moves, because auto gain levels the signals afterwards.</li>
+<li><strong>Sync State</strong> — <code>ACTIVE</code> when a signal is coming in and the tempo is being tracked, <code>SILENT</code> when there is no input or it is too quiet. If the peak meter moves but the state stays <code>SILENT</code>, the panel says the input is too quiet for beat detection: raise Input Trim or System Volume. If the engine isn't running at all, a <strong>Retry Connection</strong> button appears.</li>
+<li><strong>Audio Response</strong> (0% to 200%, default 100%) — the one control for how strongly everything that follows the music moves. It scales the band levels and Transient signals that every audio modulator reads, built-in or your own. At 0% those signals stop moving, but the section signals (Energy, Drop) are not scaled, so breakdowns and drops still change the stock looks. LFOs, beat detection and the beat clock are not affected either.</li>
+<li><strong>Auto gain readout</strong> — the line under Audio Response (<code>Auto gain  amp 1.0x  bass 1.3x ...</code>) shows how much auto gain is lifting each band right now. <code>1.0x</code> means the band is already at the reference level.</li>
+<li><strong>Sections readout</strong> — the next line shows the song-section detector behind the Section <strong>Energy</strong> and <strong>Drop</strong> signals: <code>listening...</code> for the first 20 seconds or so, then <code>normal</code> or <code>BREAKDOWN</code>, the low-end level now as a percentage of its usual level, how long it has been under 45% (a breakdown starts after 3 s), and how many drops it has called. The detector listens to the low end (70% bass, 30% full mix) before auto gain.</li>
+<li><strong>Meters and scopes</strong> — the right column has the stereo input peak meter (before routing; a channel that routing drops is marked <code>[Bypassed]</code>) and a scope for each signal a modulator can use: the raw buffer, the beat sine, the five bands (Continuous) and their hits (Transient), and the Section signals. Watch <strong>Section Energy</strong> and <strong>Section Drop</strong> through a track to see when a breakdown and drop are detected.</li>
+<li><strong>Master Tempo &amp; Link</strong> shows the current BPM, the clock source and Ableton Link status, with a button to the Tempo &amp; Sync page.</li>
+</ul>
+<hr />
+<h2 id="lfo-modulation">LFO Modulation</h2>
+<p>Clicking an <strong>LFO</strong> cell opens the LFO config. Each cell has a primary oscillator and an optional secondary modulator.</p>
+<h3 id="primary-lfo-lfo-1">Primary LFO (LFO 1)</h3>
+<p><strong>Waveforms:</strong></p>
+<ul>
+<li><strong>Sine</strong> — Smooth, rounded oscillation.</li>
+<li><strong>Triangle</strong> — Linear rise and fall, adjustable asymmetry.</li>
+<li><strong>Square</strong> — Snaps between two values. Adjust pulse width with the Hold control.</li>
+<li><strong>Random (Sample &amp; Hold)</strong> — Holds a random value for each cycle, then jumps to a new one.</li>
+</ul>
+<p><strong>Clock mode:</strong></p>
+<ul>
+<li><strong>Time</strong> — Set the period in seconds. Use Fast / Medium / Slow sliders. Changing the period (by hand, from a controller, a macro or a preset morph) only changes how fast the LFO runs; it never jumps.</li>
+<li><strong>Beat</strong> — Synced to the beat clock. Subdivisions from 1/8 beat to 8 bars.</li>
+</ul>
+<p><strong>Waveshaping:</strong></p>
+<ul>
+<li><strong>Slope</strong> — Makes the waveform asymmetric. At 0.5 it's symmetric; at 1.0 you get a slow rise and a fast drop.</li>
+<li><strong>Morph</strong> — Softens sharp corners. At 0.0 you get a pure triangle; at 1.0 you get a smooth sine-like curve.</li>
+<li><strong>Hold</strong> — Compresses the transition into a shorter moment and adds a plateau at the peak.</li>
+</ul>
+<p><strong>Range (Min / Max):</strong> Sets the output range directly: say "I want this to move between 2.0 and 6.0" and set those values. Min and Max are the lowest and highest the LFO reaches, whatever the parameter's own range, and moving one leaves the other where it is. (The LFO swings evenly either side of the midpoint, so on a 0-to-1 parameter a Min below the set value pulls the parameter down as well as up; the result is clamped at the parameter's limits.) See <a href="#the-modulation-range">The Modulation Range</a> for sliding the range and for Base and Amount.</p>
+<h3 id="secondary-modulator-lfo-2">Secondary Modulator (LFO 2)</h3>
+<p>LFO 2 modulates LFO 1 to add movement and complexity. It is off until you turn it on with its power button or pick a mode:</p>
+<ul>
+<li><strong>Off</strong> — LFO 2 does nothing; LFO 1 runs on its own.</li>
+<li><strong>AM (Amplitude Modulation)</strong> — LFO 2 scales LFO 1's depth up and down, making the oscillation breathe.</li>
+<li><strong>PM (Phase Modulation)</strong> — LFO 2 shifts LFO 1's phase, making it wobble in time.</li>
+<li><strong>Add</strong> — LFO 2's output is added directly to LFO 1's output.</li>
+</ul>
+<p>Each parameter has one LFO. LFO 2 is the second oscillator inside it, not a second modulator.</p>
+<hr />
+<h2 id="step-sequencer">Step Sequencer</h2>
+<p>The sequencer outputs a stepped voltage pattern that advances with each beat or at a set interval — good for geometric shifts, colour steps, and rhythmic stutter effects.</p>
+<blockquote>
+<p><strong>Note:</strong> The sequencer is on by default. If you don't use it, turn it off in <strong>Preferences → General</strong> (under Features, "Enable Step Sequencer"), or from the <strong>⋮</strong> kebab menu left of Edit's <strong>VAL</strong> column header, to hide its column and tab.</p>
+</blockquote>
+<h3 id="the-step-editor">The step editor</h3>
+<p>Each step is a bar. Bars sit in rows of up to 16, so a 32-step pattern is two rows. The step playing now is outlined, and every fourth step is numbered. A white line traces the output as it will actually move: flat steps when Step Hold is 100%, slides when it is lower. A dot rides the line at the current position.</p>
+<ul>
+<li><strong>Paint</strong> — click and drag across the bars to draw a pattern. Values snap to the <strong>Snap</strong> grid (5% by default; pick Off, 10%, 12.5% or 25% in the toolbar), and holding <code>Shift</code> paints freely. A fast drag fills the steps in between.</li>
+<li><strong>Nudge</strong> — hover a bar and scroll, by one Snap step per notch (<code>Shift</code> for 1%, <code>Ctrl</code> for 20%).</li>
+<li><strong>Keyboard</strong> — clicking a bar selects it (thin outline). While the pointer is over the bars, <code>Left</code> / <code>Right</code> move the selection, <code>Up</code> / <code>Down</code> nudge it (<code>Shift</code> for 1%), <code>Delete</code> or <code>Backspace</code> resets it, and <code>Enter</code> opens the number box.</li>
+<li><strong>Type a value</strong> — double-click a bar, type a number (0 to 100, or -100 to 100 for a bipolar parameter) and press Enter.</li>
+<li><strong>Reset</strong> — right-click or middle-click a bar to set it to 0.</li>
+</ul>
+<p><strong>Length</strong> is a 1 to 32 slider, so odd lengths such as 5 or 7 work. Steps past the end are kept and shown ghosted after the last playing step, so lengthening again brings them back. <strong>Phase</strong> starts the pattern part-way through, and <strong>Sync to Step 1</strong> restarts it now.</p>
+<h3 id="pattern-tools">Pattern tools</h3>
+<p>The row above the bars edits the active steps:</p>
+<ul>
+<li><strong>Randomize</strong> — random values. <strong>Auto</strong> (when randomization is enabled) — also re-roll the pattern whenever a preset or deck is randomized; the deck morph then slides between patterns. <strong>Invert</strong> — flip every step.</li>
+<li><strong>Shift &lt;</strong> / <strong>Shift &gt;</strong> — rotate the pattern one step earlier or later.</li>
+<li><strong>Copy</strong> / <strong>Paste</strong> — copy a pattern (with its length) from one sequencer to another.</li>
+<li><strong>Fill...</strong> — Ramp Up, Ramp Down, Triangle, Alternate, Pulse or All On.</li>
+<li><strong>Euclid...</strong> — spread N hits evenly across the pattern, the classic euclidean rhythm, with a Rotate control and a preview before you apply.</li>
+<li><strong>Clear</strong> — reset all 32 steps to 0.</li>
+<li><strong>Snap</strong> — the grid painting and nudging snap to.</li>
+</ul>
+<h3 id="timing">Timing</h3>
+<ul>
+<li><strong>Beat</strong> — Syncs to the beat clock. Pick a subdivision from 1/16 to 4 beats per step.</li>
+<li><strong>Time</strong> — Wall clock seconds per step (0.01s to 5.0s).</li>
+<li><strong>Frame</strong> — Advances every N render frames (1 to 120).</li>
+</ul>
+<p>Changing the clock unit keeps the same step duration where it can. Changing a Time or Frame interval while it plays keeps the current step and only changes the speed.</p>
+<h3 id="glide">Glide</h3>
+<ul>
+<li><strong>Step Hold</strong> slider — At 100% the value jumps instantly and holds flat for the full step. At 0% it glides smoothly from one step to the next over the whole duration. In between you get a hold then glide. It has a dice to randomize within a range, like the other sliders.</li>
+<li><strong>Glide Curve</strong> — Linear is a straight ramp; Smooth is an S-curve with gentle acceleration and deceleration. Greyed out while Step Hold is 100%, since nothing glides.</li>
+</ul>
+<h3 id="range">Range</h3>
+<p>The <strong>Modulation Range</strong> row sets where the bottom and the top of the step grid land on the parameter: a step at the bottom of the grid gives Min, a step at the top gives Max. It works like every other modulator's range; see <a href="#the-modulation-range">The Modulation Range</a>.</p>
+<hr />
+<h2 id="the-modulation-range">The Modulation Range</h2>
+<p>Every modulator (audio, LFO, step sequencer, MIDI) ends in the same <strong>Modulation Range</strong> row: two handles for <strong>Min</strong> and <strong>Max</strong>, measured from the parameter's set value. On a MIDI modulator the knob at 0 gives Min and at 127 gives Max.</p>
+<p><strong>Slide the whole range:</strong> drag the bar between the handles, or hold <strong>Shift</strong> and drag anywhere on the track. The span stays the same and the range stops where an end meets the end of the track.</p>
+<p><strong>Base and Amount:</strong> the same range can be described as a <strong>Base</strong> and an <strong>Amount</strong>. For modulators that swing both ways (LFOs, the sequencer on a parameter that goes negative), Base is the middle of the range and Amount how far it reaches either side. For modulators that only push up from rest (audio, MIDI, the sequencer on a 0-to-1 parameter), Base is where it rests (the bottom) and Amount how far it reaches up. Right-click the <strong>Base</strong> or <strong>Amount</strong> caption above the track for MIDI Learn and OSC Learn, or click it while a macro knob is learning. (A MIDI modulator's own range can't be mapped: that would be a controller driving a controller.) A control on Base moves the range without changing its size; a control on Amount opens or closes it. Min and Max can be learned the same way, from their own captions. Because a mapping is tied to Base, Amount, Min or Max, never to what the row shows, it keeps working however you edit the range on screen.</p>
+<p>From the screen the range stays on the track. A controller can push it further: Base near the top with a large Amount sends Max past the end, and the parameter's own limit then clamps the result.</p>
+<p><strong>Rolling the range:</strong> turn on the row's dice and the row splits into two roll rows. The button under the row's name picks what is rolled:</p>
+<ul>
+<li><strong>Ends</strong> rolls Min and Max separately, each somewhere in its own row. Good when any range will do and you want the most variety.</li>
+<li><strong>Base·Amt</strong> rolls Base and Amount separately. Pin Base (the lock in its row) to keep the range centred where it is while its size varies; pin Amount to keep the size and move it around.</li>
+</ul>
+<p>In either mode the lock at the left of a row pins that row: rolls leave it alone, and the row then edits its current value. Right-click the dice to roll now. A preset made before this change keeps rolling the way it did: audio and LFO ranges in Ends, sequencer and MIDI ranges in Base·Amt.</p>
+<hr />
+<h2 id="modulation-operators">Modulation Operators</h2>
+<p>When you set up a modulator, you also choose how it combines with the base value:</p>
+<ul>
+<li><strong>ADD</strong> — The modulation signal is added on top of the base value. Most common.</li>
+<li><strong>MUL</strong> — The signal multiplies the base value. Quiet when the base is low, loud when it's high. Like ring modulation.</li>
+<li><strong>SCALE</strong> — Attenuates the base value based on the signal. At zero signal you get full base value; at full signal the base is scaled down. Useful for "duck" effects.</li>
+</ul>
+<p>All outputs are clamped to the parameter's valid range automatically.</p>
+<hr />
+<h2 id="shortcuts-power-user-tips">Shortcuts &amp; Power-User Tips</h2>
+<h3 id="how-values-are-shown">How values are shown</h3>
+<p>Parameters, LFO and sequencer fields, and macro knobs whose range is 0 to 1 (or -1 to 1) display as <strong>0 to 100</strong> (or <strong>-100 to 100</strong>), with a decimal only when the value needs one (<code>37</code>, <code>37.4</code>). Type either form. Angles stay in degrees, and parameters with their own units (counts, Hz, seconds, BPM) keep them. This is display only: presets, MIDI and OSC still use the underlying 0 to 1 values.</p>
+<h3 id="stepped-parameters">Stepped parameters</h3>
+<p>Some parameters are really a list of choices (a mode, a palette, a segment count). Their knobs show a <strong>tick mark for each choice</strong> (none when there are more than 16), and the value always lands exactly on a choice: a knob, LFO, audio source, macro, MIDI or OSC sweep passes through the choices instead of between them. In an FX row's focus mode the knob shows the choice's name when it has one (for example a 3D mode), otherwise its number. Hover a stepped value for the number of choices. In the <strong>VAL</strong> panel a stepped parameter with up to 16 choices gets a drop-down list of them (for example the 3D mode), and its live and starting values read as the choice name.</p>
+<h3 id="adjusting-values-without-clicking">Adjusting values without clicking</h3>
+<p>Hover over any slider or number and scroll the mouse wheel:</p>
+<ul>
+<li>Scroll — fine step</li>
+<li><code>Shift</code> + scroll — medium step</li>
+<li><code>Ctrl+Shift</code> + scroll — coarse step</li>
+</ul>
+<p>Middle-click any slider to reset to factory default.</p>
+<h3 id="edit-shortcuts">Edit shortcuts</h3>
+<p>These act on the selected cell in Edit (see <a href="../macros_and_rack/">Macros &amp; the Rack</a> for which
+Edit receives them when several are open).</p>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Shortcut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Save active preset</td>
+<td><code>Ctrl+S</code></td>
+</tr>
+<tr>
+<td>Save preset as...</td>
+<td><code>Shift+Ctrl+S</code></td>
+</tr>
+<tr>
+<td>Undo</td>
+<td><code>Ctrl+Z</code></td>
+</tr>
+<tr>
+<td>Copy cell</td>
+<td><code>Ctrl+C</code> (with a CV cell selected)</td>
+</tr>
+<tr>
+<td>Paste cell</td>
+<td><code>Ctrl+V</code> (onto another cell)</td>
+</tr>
+<tr>
+<td>Copy full parameter row</td>
+<td><code>Ctrl+C</code> (with the VALUE cell selected)</td>
+</tr>
+<tr>
+<td>Clear / reset selected cell</td>
+<td><code>Delete</code> or <code>Backspace</code></td>
+</tr>
+<tr>
+<td>Toggle cell mute</td>
+<td>Middle-click the modulation cell</td>
+</tr>
+<tr>
+<td>Toggle row mute (all modulators)</td>
+<td>Right-click or middle-click the VAL cell</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Muted cells</strong> still show the live oscilloscope but don't affect the parameter — useful for previewing what a connection would do without committing to it.</p>
+<p><strong>Toggle all modulators:</strong> Right-clicking or middle-clicking the <strong>VAL</strong> cell toggles mute for all active modulators assigned to that parameter. If the parameter has no modulators, middle-clicking the VAL cell resets the base value to default.</p>
+<p><strong>Copying cells:</strong> Copy an LFO, audio, or MIDI cell and paste it onto any compatible cell — the modulator follows automatically. Copy a full parameter row (from the VALUE cell) and paste it onto another parameter to clone all settings, rescaled to the new parameter's range.</p>
+<p><strong>Right-click</strong> any parameter row label or kebab button for a context menu with randomize, copy, paste, reset, mute/unmute all modulators, and note-editing options.</p>
+<p>See <strong>Preferences → Keyboard Shortcuts</strong> for a full grouped list of all shortcuts in the app.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.expand", "search.highlight", "search.share"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

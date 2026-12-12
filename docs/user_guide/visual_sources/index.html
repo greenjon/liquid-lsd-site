@@ -1,0 +1,2733 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation for the Liquid LSD real-time graphics and audio workstation.">
+      
+      
+      
+        <link rel="canonical" href="https://liquid-lsd.greenjon.com/docs/user_guide/visual_sources/">
+      
+      
+        <link rel="prev" href="../your_workspace/">
+      
+      
+        <link rel="next" href="../modulation/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Visual Sources - Liquid LSD</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/docs-clips.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="dark" data-md-color-primary="teal" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#visual-sources" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Liquid LSD" class="md-header__button md-logo" aria-label="Liquid LSD" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Liquid LSD
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Visual Sources
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="dark" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="cyan"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/greenjon/liquid-lsd" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Liquid LSD" class="md-nav__button md-logo" aria-label="Liquid LSD" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Liquid LSD
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/greenjon/liquid-lsd" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../getting_started/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Guide
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    User Guide
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../your_workspace/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your Workspace
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual Sources
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual Sources
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#picking-a-source" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Picking a Source
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#live-video-input" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Live Video Input
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#built-in-generators" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Built-In Generators
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Built-In Generators">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mandala-mandala" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mandala (mandala)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dynamic-spiral-dynamic_spiral" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dynamic Spiral (dynamic_spiral)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#icosa-h3-icosa_h3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Icosa-H3 (icosa_h3)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#domain-warp-fluid-domain_warp_fluid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Domain Warp Fluid (domain_warp_fluid)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#gyroid-hyperspace-gyroid_hyperspace" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gyroid Hyperspace (gyroid_hyperspace)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#celestial-engine-celestial_engine" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Celestial Engine (celestial_engine)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4d-hyper-slice-hyper_slice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4D Hyper-Slice (hyper_slice)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#chladni-cymatics-chladni_cymatics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chladni Cymatics (chladni_cymatics)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mandelbox-mandelbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mandelbox (mandelbox)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kifs-kifs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        KIFS (kifs)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kifs-storm-kifs_storm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        KIFS Storm (kifs_storm)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mandelbulb-mandelbulb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mandelbulb (mandelbulb)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pseudo-kleinian-pseudo_kleinian" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pseudo Kleinian (pseudo_kleinian)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#apollonian-apollonian" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Apollonian (apollonian)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#escape-time-escape_time" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Escape Time (escape_time)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#nebula-volume-nebula_volume" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Nebula Volume (nebula_volume)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reaction-diffusion-reaction_diffusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reaction Diffusion (reaction_diffusion)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fluid-ink-fluid_ink" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fluid Ink (fluid_ink)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lenia-lenia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lenia (lenia)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quasicrystal-quasicrystal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quasicrystal (quasicrystal)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#thin-film-thin_film" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Thin Film (thin_film)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tunnel-scenes-tunnel_scenes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tunnel Scenes (tunnel_scenes)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#video-feedback-video_feedback" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Video Feedback (video_feedback)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hyperbolic-tiling-hyperbolic_tiling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hyperbolic Tiling (hyperbolic_tiling)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cyclic-ca-cyclic_ca" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cyclic CA (cyclic_ca)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mutant-automaton-cyclic_mutant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mutant Automaton (cyclic_mutant)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kuramoto-field-kuramoto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kuramoto Field (kuramoto)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#metaballs-metaballs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Metaballs (metaballs)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#superformula-superformula" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Superformula (superformula)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#superformula-3d-superformula_3d" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Superformula 3D (superformula_3d)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wave-ripples-wave_ripples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wave Ripples (wave_ripples)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#aurora-ribbons-aurora_ribbons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Aurora Ribbons (aurora_ribbons)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#isometric-voxels-isometric_voxels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Isometric Voxels (isometric_voxels)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#halftone-matrix-halftone_matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Halftone Matrix (halftone_matrix)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kali-set-kali_set" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kali Set (kali_set)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#girih-stars-girih_stars" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Girih Stars (girih_stars)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#glitch-blocks-glitch_blocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Glitch Blocks (glitch_blocks)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#voronoi-cells-voronoi_cells" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Voronoi Cells (voronoi_cells)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#voronoi-dive-voronoi_dive" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Voronoi Dive (voronoi_dive)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#spectrogram-spectrogram" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Spectrogram (spectrogram)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scope-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scope (scope)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fractal-flame-fractal_flame-experimental" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fractal Flame (fractal_flame, experimental)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#deck-transform-source-parameters-src-tab" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deck Transform &amp; Source Parameters (SRC Tab)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#effect-slots-13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Effect Slots (1–3)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#feedback" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Feedback
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wallpaper" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wallpaper
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gasket" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gasket
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#loading-your-own-isf-shaders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Loading Your Own ISF Shaders
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Loading Your Own ISF Shaders">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#where-to-put-your-shaders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where to put your shaders
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#audio-in-your-shaders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Audio in your shaders
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#naming-and-3d-sources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Naming and 3D sources
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#marking-a-shader-as-gpu-intensive" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Marking a shader as GPU-intensive
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#speeds-integrate-dont-multiply-by-time" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Speeds: integrate, don't multiply by TIME
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#standard-isf-search-paths" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Standard ISF search paths
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#adding-custom-folders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adding custom folders
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#adding-shaders-while-the-app-runs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adding shaders while the app runs
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../modulation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modulation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../presets_and_library/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presets & Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../output_and_recording/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Output & Recording
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../performance_controls/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Performance Controls
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../macros_and_rack/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Macro Controls & the Perform View
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hardware/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hardware Control
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../web_broadcast/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Web Broadcast
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cli_usage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command Line Usage & Startup Options
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../licenses/SHADERS_LICENSE.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Licenses & Credits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#picking-a-source" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Picking a Source
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#live-video-input" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Live Video Input
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#built-in-generators" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Built-In Generators
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Built-In Generators">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#mandala-mandala" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mandala (mandala)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dynamic-spiral-dynamic_spiral" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dynamic Spiral (dynamic_spiral)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#icosa-h3-icosa_h3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Icosa-H3 (icosa_h3)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#domain-warp-fluid-domain_warp_fluid" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Domain Warp Fluid (domain_warp_fluid)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#gyroid-hyperspace-gyroid_hyperspace" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gyroid Hyperspace (gyroid_hyperspace)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#celestial-engine-celestial_engine" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Celestial Engine (celestial_engine)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4d-hyper-slice-hyper_slice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4D Hyper-Slice (hyper_slice)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#chladni-cymatics-chladni_cymatics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chladni Cymatics (chladni_cymatics)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mandelbox-mandelbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mandelbox (mandelbox)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kifs-kifs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        KIFS (kifs)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kifs-storm-kifs_storm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        KIFS Storm (kifs_storm)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mandelbulb-mandelbulb" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mandelbulb (mandelbulb)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pseudo-kleinian-pseudo_kleinian" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pseudo Kleinian (pseudo_kleinian)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#apollonian-apollonian" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Apollonian (apollonian)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#escape-time-escape_time" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Escape Time (escape_time)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#nebula-volume-nebula_volume" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Nebula Volume (nebula_volume)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reaction-diffusion-reaction_diffusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reaction Diffusion (reaction_diffusion)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fluid-ink-fluid_ink" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fluid Ink (fluid_ink)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#lenia-lenia" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lenia (lenia)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quasicrystal-quasicrystal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quasicrystal (quasicrystal)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#thin-film-thin_film" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Thin Film (thin_film)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tunnel-scenes-tunnel_scenes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tunnel Scenes (tunnel_scenes)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#video-feedback-video_feedback" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Video Feedback (video_feedback)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#hyperbolic-tiling-hyperbolic_tiling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hyperbolic Tiling (hyperbolic_tiling)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cyclic-ca-cyclic_ca" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cyclic CA (cyclic_ca)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mutant-automaton-cyclic_mutant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mutant Automaton (cyclic_mutant)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kuramoto-field-kuramoto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kuramoto Field (kuramoto)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#metaballs-metaballs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Metaballs (metaballs)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#superformula-superformula" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Superformula (superformula)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#superformula-3d-superformula_3d" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Superformula 3D (superformula_3d)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wave-ripples-wave_ripples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wave Ripples (wave_ripples)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#aurora-ribbons-aurora_ribbons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Aurora Ribbons (aurora_ribbons)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#isometric-voxels-isometric_voxels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Isometric Voxels (isometric_voxels)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#halftone-matrix-halftone_matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Halftone Matrix (halftone_matrix)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#kali-set-kali_set" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kali Set (kali_set)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#girih-stars-girih_stars" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Girih Stars (girih_stars)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#glitch-blocks-glitch_blocks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Glitch Blocks (glitch_blocks)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#voronoi-cells-voronoi_cells" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Voronoi Cells (voronoi_cells)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#voronoi-dive-voronoi_dive" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Voronoi Dive (voronoi_dive)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#spectrogram-spectrogram" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Spectrogram (spectrogram)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scope-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scope (scope)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fractal-flame-fractal_flame-experimental" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fractal Flame (fractal_flame, experimental)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#deck-transform-source-parameters-src-tab" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Deck Transform &amp; Source Parameters (SRC Tab)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#effect-slots-13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Effect Slots (1–3)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#feedback" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Feedback
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wallpaper" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wallpaper
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gasket" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Gasket
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#loading-your-own-isf-shaders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Loading Your Own ISF Shaders
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Loading Your Own ISF Shaders">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#where-to-put-your-shaders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where to put your shaders
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#audio-in-your-shaders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Audio in your shaders
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#naming-and-3d-sources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Naming and 3D sources
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#marking-a-shader-as-gpu-intensive" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Marking a shader as GPU-intensive
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#speeds-integrate-dont-multiply-by-time" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Speeds: integrate, don't multiply by TIME
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#standard-isf-search-paths" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Standard ISF search paths
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#adding-custom-folders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adding custom folders
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#adding-shaders-while-the-app-runs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adding shaders while the app runs
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="visual-sources">Visual Sources</h1>
+<p>Each deck runs one source at a time. Sources range from the built-in procedural generators to ISF shaders you drop in from the internet or write yourself, and live video from other apps. On top of the source, each deck has a chain of three effect slots.</p>
+<hr />
+<h2 id="picking-a-source">Picking a Source</h2>
+<p>Click a deck's source badge and the Library below lists sources for that deck (see <a href="../your_workspace/">Your Workspace</a> / <a href="../macros_and_rack/">Macros &amp; the Modular Rack</a>). You can search by name, tag, or author. Browse automatically filters to show only sources appropriate for what you're assigning — generators for the main source slot, effects for the FX slots, and transitions for the mixer. Picks apply immediately and the list stays open, so you can try several in a row.</p>
+<p>To empty a deck, click <strong>Eject</strong> on its row (its FX chain stays). A preset whose generator isn't installed, or failed to compile, won't load: you get a message naming the missing source, and the deck keeps what it was playing.</p>
+<hr />
+<h2 id="live-video-input">Live Video Input</h2>
+<p>Besides generating its own video, a deck can show live video from another app or device. Liquid LSD receives the same GPU-sharing protocols it <a href="../output_and_recording/#sending-video-to-other-apps-spout-syphon-pipewire">sends</a>:</p>
+<ul>
+<li><strong>Windows:</strong> Spout senders</li>
+<li><strong>macOS:</strong> Syphon servers</li>
+<li><strong>Linux:</strong> PipeWire video streams: other apps' video source nodes and cameras, at any size, in RGBA, BGRA, RGBx, BGRx, YUY2 (what most webcams send) or GRAY8 (IR cameras). Two sources with the same name (a laptop's webcam and its IR sensor) are listed as <code>Name</code> and <code>Name (2)</code>.</li>
+</ul>
+<p>Every stream running right now is listed in Browse under <strong>External video</strong> (see <a href="../presets_and_library/">Presets &amp; Library</a>). The list refreshes every couple of seconds, so a stream appears shortly after its app starts sending and disappears when it stops. Load one like any other source. A live stream has a single <strong>Gain</strong> parameter in place of a generator's parameter list, and the deck's FX chain, levels and transitions work on it exactly as they do on a generator.</p>
+<p>Streams are not files, so they cannot be saved as presets, added to playlists or queued.</p>
+<hr />
+<h2 id="built-in-generators">Built-In Generators</h2>
+<p>Liquid LSD includes a curated suite of 39 built-in procedural generators spanning harmonic geometry, 3D raymarching, 3D fractals, volumetric gas, 4D polytopes, organic fluid dynamics, living simulations, acoustic wavefields, two audio visualizers that draw the sound itself, and a set of light generators that run comfortably on integrated graphics.</p>
+<p>The raymarchers (Icosa-H3, Gyroid Hyperspace, 4D Hyper-Slice, Nebula Volume, Superformula 3D and the fractals below) show a gauge mark in the browser: they are GPU-intensive and can run slowly on integrated graphics. The fractals are tuned for a mid-range discrete GPU (an RTX A2000 or better); every one has a <strong>Quality</strong> knob, and lowering it is the first thing to try if a deck stutters.</p>
+<p><strong>Decks off air cost less.</strong> Deck PV only feeds its monitor, so it renders at half the output size (full size when you send it out over Spout / Syphon / PipeWire). With <strong>Off-air decks at half frame rate</strong> on (<em>Preferences &gt; General</em>, on by default), a deck the output can't show at the moment (A or B faded fully across, a deck or the master at level 0, and PV) renders every other frame, leaving the GPU to the decks on air. Its monitor runs at half rate, and simulations and feedback trails on it advance at half speed until it comes on air. A deck you stream always renders every frame.</p>
+<p><strong>Black is transparent.</strong> Generators let the BG deck (or any layer beneath them) show through wherever they are black: a source's alpha follows its brightest colour channel, so bright areas cover what is behind and dark areas reveal it. Over a black BG nothing changes.</p>
+<p><strong>Updates.</strong> When you install a new version, bundled generator files you haven't changed are updated to the new version; a file you edited is kept as it is (the log says so).</p>
+<h3 id="mandala-mandala">Mandala (<code>mandala</code>)</h3>
+<p>The signature parametric harmonic curve engine. Mandala generates intricate symmetrical geometry using over 300 curated harmonic ratios. Built-in size normalization guarantees the outer boundary stays stable and fills your frame cleanly no matter how aggressively you modulate parameters.</p>
+<ul>
+<li><strong>Lobes</strong>: Selects the petal-count harmonic group (3 to 26 lobes).</li>
+<li><strong>Recipe Select</strong>: Browses individual frequency ratios within the active Lobes group.</li>
+<li><strong>Arm Lengths (L1–L4)</strong>: Sets harmonic amplitude from primary outer petals down to inner detail loops.</li>
+<li><strong>3D Elevation</strong>: Pair with the <code>3d_elevation</code> filter in any FX slot to wrap Mandala into a spherical gyro, cube cage, 6-plane intersection, or 24-chamber kaleidoscope.</li>
+</ul>
+<h3 id="dynamic-spiral-dynamic_spiral">Dynamic Spiral (<code>dynamic_spiral</code>)</h3>
+<p>A high-performance particle dynamics system where particles spiral outward under radial wave, shear, and velocity damping forces.</p>
+<ul>
+<li><strong>Max Points</strong>: Particle density across the visible spiral.</li>
+<li><strong>Wave Freq &amp; Wave Amp</strong>: Modulates particle trajectories into undulating ripple formations.</li>
+<li><strong>Shear</strong>: Applies tangential twisting to particle velocity, creating spiral vortices.</li>
+<li><strong>Trail Decay</strong>: Governs the longevity of particle streaks. Low decay produces luminous, silky light trails.</li>
+</ul>
+<h3 id="icosa-h3-icosa_h3">Icosa-H3 (<code>icosa_h3</code>)</h3>
+<p>A native 3D Coxeter $H_3$ raymarcher combining a continuous Icosahedron/Dodecahedron duality morph with an independent spike-and-blocker stellation CSG.</p>
+<ul>
+<li><strong>Morph</strong>: Continuous 4-stage cyclic Coxeter morph:</li>
+<li><code>0.00 – 0.25</code>: Icosahedron (20 triangular faces) $\to$ Dodecahedron (12 pentagonal faces).</li>
+<li><code>0.25 – 0.50</code>: Dodecahedron $\to$ Great Stellated Dodecahedron.</li>
+<li><code>0.50 – 0.75</code>: Great Stellated Dodecahedron $\to$ Great Icosahedron.</li>
+<li><code>0.75 – 1.00</code>: Great Icosahedron $\to$ Icosahedron.</li>
+<li><strong>Support H</strong>: Wythoff facet cutting: negative values truncate vertices (e.g. $-0.15$ yields the truncated icosahedron / Buckyball), while positive values bevel edges.</li>
+<li><strong>Opacity</strong>: Translucency control ($0.6 \dots 0.8$ reveals internal self-intersecting facets).</li>
+<li><strong>Camera Controls</strong>: Native 3D pitch (<code>RotateX</code>), yaw (<code>RotateY</code>), roll (<code>RotateZ</code>), and <code>Zoom</code> exposed in the View tab.</li>
+</ul>
+<h3 id="domain-warp-fluid-domain_warp_fluid">Domain Warp Fluid (<code>domain_warp_fluid</code>)</h3>
+<p>A multi-scale domain-warped fluid simulation with fractional Brownian motion (fBm) curl noise, dynamic vorticity, surface specular normals, and iridescent liquid marbling. Evokes 1960s liquid light overheads, oil-on-water marbling, and liquid metal.</p>
+<ul>
+<li><strong>Warp Strength &amp; Swirl</strong>: Dial from gentle chromatic ripples to turbulent psychedelic marbling.</li>
+<li><strong>Specular Gloss</strong>: Computes finite-difference surface normals and specular highlights for a wet, embossed liquid look.</li>
+<li><strong>Palette Modes</strong>:</li>
+<li><code>0</code>: Psychedelic Neon (Cyan / Magenta / Gold / Emerald)</li>
+<li><code>1</code>: Liquid Chrome / Mercury</li>
+<li><code>2</code>: Oil Slick / Prismatic Iridescence</li>
+<li><code>3</code>: Opal Sunset / Warm Fire &amp; Dusk</li>
+<li><code>4</code>: Deep Ocean Bioluminescence</li>
+</ul>
+<h3 id="gyroid-hyperspace-gyroid_hyperspace">Gyroid Hyperspace (<code>gyroid_hyperspace</code>)</h3>
+<p>A native 3D raymarcher rendering Triply Periodic Minimal Surfaces (TPMS) with continuous morphing between Gyroid, Schwarz P, and Neovius minimal surfaces, volumetric internal radiance, and camera flight.</p>
+<ul>
+<li><strong>Surface Type</strong>: Smoothly morphs the minimal surface geometry between Gyroid (<code>0.0</code>), Schwarz P (<code>1.0</code>), and Neovius (<code>2.0</code>).</li>
+<li><strong>Wall Thickness &amp; Hole Scale</strong>: Transitions from delicate skeletal lattices to dense porous bio-sponges.</li>
+<li><strong>Wireframe Mode</strong>: Carves open coordinate lattice struts to reveal an architectural cage.</li>
+<li><strong>Flight Speed</strong>: Camera flight forward through the infinite labyrinth.</li>
+<li><strong>Core Glow</strong>: Volumetric radiance accumulating inside internal chambers.</li>
+</ul>
+<h3 id="celestial-engine-celestial_engine">Celestial Engine (<code>celestial_engine</code>)</h3>
+<p>A multi-symmetry sacred geometry and op-art generator combining Flower of Life overlapping circles, concentric harmonic rings, phase twisting, and moiré fringes.</p>
+<ul>
+<li><strong>Symmetries</strong>: Discrete rotational symmetry fold count from 3 to 24.</li>
+<li><strong>Ring Density &amp; Moiré Strength</strong>: Cross-modulates radial harmonic rings to produce shimmering optical interference fringes.</li>
+<li><strong>Flower Fold</strong>: Folds the coordinate space into intersecting Flower of Life geometry.</li>
+<li><strong>Pulse Wave</strong>: Expanding radial shockwave ring, ideal for kick/snare CV modulation.</li>
+</ul>
+<h3 id="4d-hyper-slice-hyper_slice">4D Hyper-Slice (<code>hyper_slice</code>)</h3>
+<p>A raymarched 3D cross-section (MRI scan) through 4-dimensional 120-cell (600 vertices) and 600-cell (120 vertices) polytopes using the $H_4$ Coxeter reflection group (order 14,400).</p>
+<ul>
+<li><strong>Slice Offset W</strong>: Sweeps the 3D cutting hyperplane along the 4th dimension ($W$ axis), revealing shifting geometric cross-sections.</li>
+<li><strong>4D Hyper-Rotations (<code>RotateXW</code>, <code>RotateYW</code>, <code>RotateZW</code>)</strong>: Rotates the polytope through 4-space, turning geometry inside-out in 3D.</li>
+<li><strong>Polychoron Morph</strong>: Smoothly interpolates the facet normals between the 600-cell and 120-cell.</li>
+<li><strong>Support H</strong>: Adjusts Wythoff facet cutting distance.</li>
+<li><strong>Face Opacity &amp; Edge Highlight</strong>: Crystal interior reveal with glowing ridge boundaries.</li>
+</ul>
+<h3 id="chladni-cymatics-chladni_cymatics">Chladni Cymatics (<code>chladni_cymatics</code>)</h3>
+<p>Sand on a vibrating plate. A plate rings only at whole-number modes, and the sand collects on the lines that stay still. Pushing a mode number across a whole number changes the mode: the old pattern dissolves, the sand is thrown up and settles into the new figure.</p>
+<ul>
+<li><strong>Plate</strong>: square plate, round plate, or water dish. The dish shows Faraday wave mandalas.</li>
+<li><strong>Mode M, Mode N</strong>: the mode numbers. On the square plate they count lines across and down. On the round plate N counts rings and M sets the diameters (1 = rings only). On water they set the ring counts of two waves.</li>
+<li><strong>Pitch Follow</strong>: lets the music pick the mode, as the driving tone does on a real plate. The loudest held note between 180 Hz and 3.5 kHz scales Mode M and N: higher notes give finer figures. A note has to be held and clearly louder than the current one to take over, so drum hits don't flicker the pattern; with typical music it changes every 2 seconds or so. 0 leaves the modes to the knobs.</li>
+<li><strong>Pitch Range</strong>: how far a note moves the modes. 0 is a real plate (an octave up is 1.4 times the mode numbers, so only big leaps change the figure), 50 doubles the modes per octave so melodies redraw it, 100 reacts to small melodic steps.</li>
+<li><strong>Mode Mix</strong>: blends the mode with its partner. This is the main source of variety: the same mode numbers give straight crosses, loops or lattices. The two ends look the same, so an LFO can sweep it around.</li>
+<li><strong>Symmetry</strong>: water only, the fold count of the dish pattern (3 to 12).</li>
+<li><strong>Mode Snap</strong>: how a mode change looks, from a slow blend across the whole step to an instant jump.</li>
+<li><strong>Line Width, Settled</strong>: the width of the sand lines and how much of the sand has reached them. Pulling Settled down on a kick throws the sand off the lines.</li>
+<li><strong>Vibration</strong>: how fast the loose grains hop.</li>
+<li><strong>Invert (Antinodes)</strong>: shows the moving surface instead of the sand, lit like water.</li>
+<li><strong>Glow</strong>: a soft halo around the sand lines.</li>
+<li><strong>Palette Mode</strong>: Obsidian &amp; Gold Sand, Electric Cymatic Blue, Prismatic Spectrum, and Bioluminescent Emerald.</li>
+<li><strong>Hue Offset</strong>: turns the colours of the Prismatic Spectrum palette (the other palettes ignore it).</li>
+<li><strong>Scale</strong>: 1x shows the whole plate; zoom in to fill the frame.</li>
+</ul>
+<h3 id="mandelbox-mandelbox">Mandelbox (<code>mandelbox</code>)</h3>
+<p>A raymarched Mandelbox: space is repeatedly folded into a box, inverted in a sphere and scaled, producing cathedral-like chambers. The camera glides in and out and stays outside the solid. The light is camera-relative, so the lit side always faces you as the view turns.</p>
+<ul>
+<li><strong>Scale</strong>: The fold scale. Right of centre gives the classic box, left of centre the inverted variants. It jumps at the centre, so avoid automating across it.</li>
+<li><strong>Fold Limit, Min Radius, Max Radius</strong>: Box-fold size and the two sphere-fold radii; they reshape the chambers.</li>
+<li><strong>Quality</strong>: Ray-march steps, fold iterations and ambient-occlusion taps together.</li>
+<li><strong>Flight Speed, Glow</strong>: Signed in-and-out camera motion, and a halo from near-miss rays.</li>
+<li><strong>Color Mode</strong>: Orbit trap (origin), orbit trap (planes), sphere-fold fraction, normal spectrum, depth.</li>
+</ul>
+<h3 id="kifs-kifs">KIFS (<code>kifs</code>)</h3>
+<p>A kaleidoscopic iterated-function-system fractal: repeated folds, a scale and an offset toward a fixed vertex, with a rotation added at every iteration. The light is camera-relative, so the lit side always faces you as the view turns.</p>
+<ul>
+<li><strong>Fractal Type</strong>: Menger-like, Sierpinski tetrahedron, octahedral, a mixed construction, or icosahedral (the same symmetry as the Icosahedron source, nested many levels deep).</li>
+<li><strong>Vertex</strong> (icosahedral type only): where the smaller copies sit, which sets the outline: 0 icosahedron, about 0.3 truncated icosahedron (a football), 0.5 icosidodecahedron, about 0.7 truncated dodecahedron, 1 dodecahedron. Low values (0.1 to 0.25) carve deep recessed panels inside raised frames. Pair it with Color Mode 1, which on this type colours the raised frames and the recessed panels in opposite hues (Hue Offset picks the frame colour: about 0.08 gives copper frames over blue panels).</li>
+<li><strong>Scale, Offset</strong>: Look controls on the construction; away from the centre it stops tiling exactly.</li>
+<li><strong>Twist X/Y/Z, Morph Speed</strong>: Rotation applied to each nested level of the fractal except the outermost, so the object stays in place while its inner geometry twists (safe to modulate with an LFO). Morph Speed adds a time-driven rotation to the same twist. Morph Speed defaults to 0, so nothing moves until you raise it.</li>
+<li><strong>Flight Speed</strong>: Endless self-similar dolly toward the fixed vertex; negative flies outward. Defaults to 0 (holds still).</li>
+<li><strong>Rotate X/Y/Z</strong>: Turn the camera rig around the whole object; these never animate on their own.</li>
+<li><strong>Quality, Glow, Color Mode</strong>: Detail versus speed, a grazing-ray halo, and five colourings.</li>
+<li><strong>Color Spread</strong>: Folding makes every copy of a detail identical, so this shifts hue by fold depth, position in space and facing direction to bring in more colours. 0 is the plain ramp; the gold ramp ignores it.</li>
+</ul>
+<h3 id="kifs-storm-kifs_storm">KIFS Storm (<code>kifs_storm</code>)</h3>
+<p>The original KIFS, brought back. Where KIFS builds one clean crystal and holds it still, KIFS Storm turns every fold level, the outermost included, by a free angle before a six-way kaleidoscope fold. Each level turns against the one before, so the nested cubes tumble against each other and spread across the whole frame. The colour is flat neon with no shading depth: an acid palette, glow in the creases and a halo where it is dense. GPU-heavy.</p>
+<ul>
+<li><strong>Fold Angle X/Y/Z</strong>: The rotation applied at every level. Small changes swing the whole structure. Each base shape adds its own starting angles, so 0 is already twisted.</li>
+<li><strong>Tumble Speed</strong>: Keeps the fold angles turning on their own, each axis at a different rate, so the storm never repeats. On by default; 0 freezes it.</li>
+<li><strong>Iterations, Scale, Fold X/Y/Z</strong>: How many levels, how much each shrinks, and how far the copies are pushed apart on each axis. A low Scale (below about a third) and uneven Fold offsets give the densest storm.</li>
+<li><strong>Shape Morph, Smoothness</strong>: The base shape (cube, sphere, tetrahedron, dodecahedron, truncated icosahedron, melting together in between), and rounded creases for organic blobs.</li>
+<li><strong>Trap Mode, Trap Glow</strong>: What the colour measures, and neon in the creases. Trap Glow rises very fast; above about half it floods the surfaces.</li>
+<li><strong>Normal Coloring, Normal Frequency, Color Shift, Glow</strong>: Colour bands that follow the surface and slowly scroll, how many bands, the palette's hue, and the halo.</li>
+<li><strong>Repeat Spacing, Repeat 3D, Fly Speed</strong>: Repeat Spacing tiles the fractal into an endless lattice with the camera in a corridor between the copies (Repeat 3D on also stacks it up and down). Fly Speed then flies down the corridor. Without Repeat, Fly Speed moves the cluster away.</li>
+<li><strong>Zoom, Rotate X/Y/Z</strong>: Camera distance and turn. Too far in and the camera enters the cluster and the frame fills with one colour.</li>
+</ul>
+<p>Randomizing it rolls the full circle on every Fold Angle, as the original did, so each roll is a new storm.</p>
+<h3 id="mandelbulb-mandelbulb">Mandelbulb (<code>mandelbulb</code>)</h3>
+<p>A raymarched Mandelbulb, the 3D analogue of the Mandelbrot set built on a power map in spherical coordinates, with a turntable camera. The light is camera-relative, so the lit side always faces you as the view turns.</p>
+<ul>
+<li><strong>Power</strong>: Exponent from 2 to 16 (default 8). Non-integer values show a cut seam.</li>
+<li><strong>Power Swing</strong>: A slow automatic oscillation of the power; 0 keeps it fixed.</li>
+<li><strong>Julia Mix</strong>: Blends toward a Julia set.</li>
+<li><strong>Bailout</strong>: Escape radius; higher keeps more of the set at higher cost.</li>
+<li><strong>Quality, Flight Speed, Glow, Color Mode</strong>: Detail versus speed, turntable speed (signed), halo, five colourings.</li>
+</ul>
+<h3 id="pseudo-kleinian-pseudo_kleinian">Pseudo Kleinian (<code>pseudo_kleinian</code>)</h3>
+<p>A fly-through of a Kleinian-style structure: a periodic mirror fold followed by repeated sphere inversion, with the camera travelling down an open channel.</p>
+<ul>
+<li><strong>Slab Size, Inversion Radius, Inversion Strength</strong>: Spacing of the repeating structure, and how the inversion carves and magnifies it.</li>
+<li><strong>Offset X/Y/Z</strong>: Shifts that reshape the channels and walls.</li>
+<li><strong>Core Size</strong>: Wall thickness. Near the maximum the channel can fill in and the frame goes flat.</li>
+<li><strong>Quality, Flight Speed, Color Mode</strong>: Detail versus speed, signed fly-through speed, four colourings.</li>
+</ul>
+<h3 id="apollonian-apollonian">Apollonian (<code>apollonian</code>)</h3>
+<p>A fly-through of an Apollonian-style sphere gasket: space is tiled into cells and inverted in a sphere, packing smaller and smaller spheres into the gaps.</p>
+<ul>
+<li><strong>Cell Size, Inversion Radius, Inversion Strength</strong>: Lattice spacing and the inversion that sets how the spheres touch. Very small radii collapse the gasket to flat walls.</li>
+<li><strong>Twist</strong>: Per-iteration rotation that bends the lattice into spiralling forms.</li>
+<li><strong>Core Size</strong>: Sphere thickness.</li>
+<li><strong>Quality</strong>: Defaults low (0.08) for two-deck headroom; raise it for finer small spheres.</li>
+<li><strong>Flight Speed, Color Mode</strong>: Signed fly-through speed, four colourings.</li>
+</ul>
+<h3 id="escape-time-escape_time">Escape Time (<code>escape_time</code>)</h3>
+<p>High-iteration 2D escape-time fractals with smooth colouring and orbit traps.</p>
+<ul>
+<li><strong>Fractal Type</strong>: the family.<ul>
+<li><strong>Classic</strong>: the familiar z^p + c.</li>
+<li><strong>Burning Ship</strong>: folds z into one quadrant before each step, which gives sharp, ship-like edges.</li>
+<li><strong>Newton</strong>: relaxed Newton on z^3 - 1, one colour family per root.</li>
+<li><strong>Tricorn</strong>: mirrors z before each step; three-fold and spiky.</li>
+<li><strong>Hybrid</strong>: mixes those folds from step to step (see Hybrid Rule) for hard-edged, architectural, "glitched" shapes.</li>
+</ul>
+</li>
+<li><strong>Set</strong>: <strong>Julia</strong> draws one set for the constant c and morphs as c moves. <strong>Mandelbrot</strong> draws the map of every c at once; it holds still, so pan and zoom it with Center and Zoom. Newton ignores it.</li>
+<li><strong>Hybrid Rule</strong> (Hybrid only): <strong>Ship + Tricorn</strong>, <strong>Ship + Plain</strong>, <strong>Tricorn + Plain</strong> and <strong>Ship + Swap</strong> alternate the two every step (Swap trades x and y). <strong>Three-Way</strong> runs Ship, Tricorn and Swap in turn. <strong>Split</strong> uses Ship on the left half and Tricorn on the right. <strong>Glitch</strong> swaps in two quadrants and folds in the other two, so the picture breaks along the axes. The dice roll the rule as well as the family.</li>
+<li><strong>Julia Radius, Julia Angle, Morph Speed</strong>: Position of the Julia constant and how fast it orbits the origin, which morphs the set. In Newton they set the relaxation of the step. The Mandelbrot set ignores them.</li>
+<li><strong>Power</strong>: Exponent of the iteration (2 to 6); fractional values show a seam.</li>
+<li><strong>Turbulence</strong>: Ripples the edges of the set without moving it, from a slight wobble to torn, smeared edges. The stock default ripples on the hi-hats (a snare shake is there, off). Newton ignores it.</li>
+<li><strong>Detail</strong>: Iteration cap (48 to 400). Above 0.75 it also turns on 2x2 antialiasing, which costs four times as much.</li>
+<li><strong>Zoom, Center X/Y, Rotation</strong>: Own camera, magnifying 0.3x to 3000x. fp32 breaks down at the top of the range (the image goes blocky); deep zoom is not supported.</li>
+<li><strong>Color Mode, Color Cycle, Trap Glow</strong>: Smooth escape count, orbit trap, final angle or monochrome; hue cycling speed and trap glow strength.</li>
+</ul>
+<h3 id="nebula-volume-nebula_volume">Nebula Volume (<code>nebula_volume</code>)</h3>
+<p>A volumetric nebula: the camera flies through glowing gas filaments that are lit by a drifting inner light and shadow themselves, with a starfield behind.</p>
+<ul>
+<li><strong>Density, Coverage, Scale, Turbulence</strong>: Gas opacity, how much of the volume is filled, the size of the structures and the warp that twists them.</li>
+<li><strong>Detail</strong>: Noise octaves, 1 to 5.</li>
+<li><strong>Quality, Lighting</strong>: View-ray steps and self-shadowing taps (0 to 4). These are the cost knobs; lower them first if a deck stutters. The defaults are light, and Detail 4 with Quality and Lighting at maximum is very heavy.</li>
+<li><strong>Flight Speed, Drift</strong>: Signed camera flight and the speed at which the gas evolves.</li>
+<li><strong>Glow, Color Mode</strong>: Emission brightness and four colourings.</li>
+</ul>
+<h3 id="reaction-diffusion-reaction_diffusion">Reaction Diffusion (<code>reaction_diffusion</code>)</h3>
+<p>A Gray-Scott chemical simulation on a persistent 512 x 512 grid that grows maze, worm, coral, spot and splitting-cell patterns, lit as relief. The grid is fixed, so it costs the same at any output size and does not show the heavy-shader gauge.</p>
+<ul>
+<li><strong>Regime, Feed Trim, Kill Trim</strong>: Position along the feed/kill path through the pattern types, and fine trims. The kill rate is kept inside the band where patterns exist, so extreme trims flatten out instead of going black. After a change the pattern needs a few seconds to re-form.</li>
+<li><strong>Diffusion</strong>: Scale of the pattern.</li>
+<li><strong>Sim Speed</strong>: Time step per frame, so the pattern evolves faster at higher frame rates.</li>
+<li><strong>Reseed</strong>: Crossing the middle seeds the grid again once. An empty grid, for example after a resize or when the chemistry dies out, seeds itself.</li>
+<li><strong>Relief, Zoom, Color Mode</strong>: Embossed lighting, magnification of the grid, four colourings.</li>
+</ul>
+<h3 id="fluid-ink-fluid_ink">Fluid Ink (<code>fluid_ink</code>)</h3>
+<p>Ink in a persistent stable-fluids simulation (384 x 384): orbiting emitters stir and dye an incompressible flow that forms shear layers and curls.</p>
+<ul>
+<li><strong>Emitters, Stir Force, Swirl, Turbulence</strong>: How many emitters (1 to 4), how hard they push, curl preservation and noise forcing.</li>
+<li><strong>Viscosity, Dye Fade</strong>: Flow damping and how quickly the ink fades.</li>
+<li><strong>Projection</strong>: How completely the flow is made incompressible; 1 is the proper setting.</li>
+<li><strong>Sim Speed</strong>: Time step per frame. 0 freezes the simulation.</li>
+<li><strong>Color Mode</strong>: Four colourings of the ink.</li>
+</ul>
+<h3 id="lenia-lenia">Lenia (<code>lenia</code>)</h3>
+<p>A continuous cellular automaton on a persistent 256 x 256 grid. A smooth ring kernel and a bell-shaped growth rule produce soft blobs, rings and stripes. This version does not reliably produce the gliding creatures of the published Lenia; expect living textures rather than travelling organisms.</p>
+<ul>
+<li><strong>Growth Center, Growth Width</strong>: The growth rule. Narrow widths at a high centre can kill the pattern; reseed if the field goes dark.</li>
+<li><strong>Kernel Radius</strong>: Neighbourhood size, 5 to 13 cells; larger is bigger structures and costs more.</li>
+<li><strong>Sim Speed, Seed Density, Reseed</strong>: Time step per frame, amount of seed material and a latch that reseeds when crossed.</li>
+</ul>
+<h3 id="quasicrystal-quasicrystal">Quasicrystal (<code>quasicrystal</code>)</h3>
+<p>Five to eight rotated cosine gratings with drifting phases add up to Penrose-like quasi-periodic patterns. Light enough for integrated graphics, like the other generators in this group (no heavy-shader gauge).</p>
+<ul>
+<li><strong>Gratings</strong>: How many gratings, 5 to 8. Six gives a plain hexagonal lattice rather than a quasi-periodic one.</li>
+<li><strong>Style, Palette</strong>: Smooth, banded, two-tone or neon-line rendering, and four cosine palettes.</li>
+<li><strong>Frequency, Bands, Sharpness</strong>: Detail scale, number of contour bands and edge hardness.</li>
+<li><strong>Rotation, Spin Speed, Drift Speed</strong>: Static rotation, continuous spin and phase drift. Negative speeds reverse.</li>
+<li><strong>Quality</strong>: From half up, 2 x 2 supersampling.</li>
+</ul>
+<h3 id="thin-film-thin_film">Thin Film (<code>thin_film</code>)</h3>
+<p>Oil-slick iridescence. A slowly flowing, domain-warped noise field is read as the thickness of a thin film and coloured by interference, with a shift by view angle and a specular sheen.</p>
+<ul>
+<li><strong>Flow Speed, Scale, Turbulence</strong>: How fast, how large and how marbled the flow is.</li>
+<li><strong>Film Thickness, Thickness Range, Contrast</strong>: Where in the colour sequence the film sits, how much it varies, and how strongly the relief bends the colours.</li>
+<li><strong>Sheen</strong>: Strength of the highlight.</li>
+<li><strong>Quality</strong>: Noise octaves, 1 to 4.</li>
+</ul>
+<h3 id="tunnel-scenes-tunnel_scenes">Tunnel Scenes (<code>tunnel_scenes</code>)</h3>
+<p>Three analytic tunnel flythroughs with no ray marching.</p>
+<ul>
+<li><strong>Scene</strong>: A synthwave grid floor and ceiling with a horizon sun, a Truchet-tiled tunnel, or an N-sided wormhole.</li>
+<li><strong>Sides</strong>: Number of sides of the wormhole, 3 to 12.</li>
+<li><strong>Speed, Twist, Camera Sway</strong>: Forward speed (negative reverses), spiral twist, and camera drift.</li>
+<li><strong>Glow, Fog, Line Width</strong>: Line glow, distance fade and line thickness.</li>
+<li><strong>Quality</strong>: Layer count and antialiasing width.</li>
+</ul>
+<h3 id="video-feedback-video_feedback">Video Feedback (<code>video_feedback</code>)</h3>
+<p>Classic video feedback as a generator. A small persistent frame is re-sampled each frame with zoom, rotation and drift, decayed, hue-shifted and re-fed with moving seed shapes, giving endless tunnels, spirals and trails.</p>
+<ul>
+<li><strong>Zoom, Rotation, Hue Shift</strong>: Per-second change applied to the previous frame; negative values reverse.</li>
+<li><strong>Decay</strong>: How quickly trails fade.</li>
+<li><strong>Seed Shape, Seed Size, Drift</strong>: The shape fed into the loop (ring, polygon, spinning line, soft blob), its size, and the wandering of the whole image.</li>
+<li><strong>Quality</strong>: Blur taps in the loop.</li>
+<li>The buffer is square, so on a widescreen output about half of its height is visible.</li>
+</ul>
+<h3 id="hyperbolic-tiling-hyperbolic_tiling">Hyperbolic Tiling (<code>hyperbolic_tiling</code>)</h3>
+<p>A Poincare-disk {P,Q} tiling built by mirror folds, in the manner of Escher's Circle Limit prints, with edge glow and a drifting view.</p>
+<ul>
+<li><strong>Tile Sides P, Tiles Per Vertex Q</strong>: The tiling, 3 to 10 each. If the pair is not hyperbolic, Q is raised to the nearest valid value (3,3 shows 3,7).</li>
+<li><strong>Speed, Drift, Spin</strong>: View movement across the disk and rotation of the tiling.</li>
+<li><strong>Edge Width, Glow, Subdivision Lines</strong>: Edge styling.</li>
+<li><strong>Color Mode, Outside Disk</strong>: Tile colouring and what fills outside the disk.</li>
+<li><strong>Quality</strong>: Cap on fold iterations.</li>
+</ul>
+<h3 id="cyclic-ca-cyclic_ca">Cyclic CA (<code>cyclic_ca</code>)</h3>
+<p>A cyclic cellular automaton (a Belousov-Zhabotinsky look) on a persistent 256 x 256 grid. Noise organises itself into rotating spirals and waves; allow a few seconds for the spirals to form.</p>
+<ul>
+<li><strong>States, Threshold, Neighbourhood</strong>: How many cyclic states, how many neighbours one state ahead make a cell advance, and which cells count as neighbours. Few states with a low threshold make clean spirals; many states or a high threshold can freeze into static noise.</li>
+<li><strong>Speed, Seed Density, Reseed</strong>: Generations per second, how much of the grid starts non-zero, and a latch that restarts from fresh noise.</li>
+</ul>
+<h3 id="mutant-automaton-cyclic_mutant">Mutant Automaton (<code>cyclic_mutant</code>)</h3>
+<p>A cyclic cellular automaton whose rule keeps changing. On every <strong>Mutate</strong> trigger (once a bar by default) it picks a new rule (radius, threshold, number of colours, neighbourhood) and a new palette, but keeps the pattern on screen: the new rule takes over the old picture, so it morphs from one look into the next and never settles. Mutations, and <strong>Stamp</strong> triggers (hard kicks by default), punch pinwheels (which seed spirals), ring waves and static discs into the grid. With Grid on <strong>Breathe</strong> the grid steps from 128 to 256 to 512 cells and back every four mutations, so the same structures turn finer and coarser.</p>
+<ul>
+<li><strong>Mutate, Stamp</strong>: Triggers. Each rise past the middle mutates the rule, or punches in one stamp. The stock default drives Mutate with a 4-beat LFO and Stamp with kick hits; bypassed alternatives mutate every two bars or on the drop.</li>
+<li><strong>Wildness</strong>: Low keeps to spiral rules; high adds labyrinth, stripe, turbulent and lava-lamp rules and jitters their threshold and colour count.</li>
+<li><strong>Stamp Size, Stamps per Mutation</strong>: How big the stamps are, and how many (0 to 3) each mutation adds.</li>
+<li><strong>Speed, Grid</strong>: Generations per second; Breathe or a fixed 128, 256 or 512 grid.</li>
+<li><strong>Palette</strong>: Random (a new palette on every mutation, sometimes with black, which shows the layer below) or one of four fixed palettes; Hue Offset, Saturation, Brightness and Quality (crisp cells or smoothed) as in Cyclic CA.</li>
+</ul>
+<h3 id="kuramoto-field-kuramoto">Kuramoto Field (<code>kuramoto</code>)</h3>
+<p>A grid of coupled oscillators (the Kuramoto model). Every cell holds a phase, shown as a colour, that turns at its own natural speed and pulls towards its neighbours' phases. Weak pulling leaves shimmering static; stronger pulling grows travelling waves and then big rotating spirals, each turning around a core where all the colours meet. The colours turn with <strong>Drive</strong>, which the stock default drives once a bar from the beat clock, and <strong>Entrain</strong> pulls the whole field into step with it: the stock default turns Entrain up on the drop, so the frame snaps into one pulsing colour.</p>
+<ul>
+<li><strong>Coupling</strong>: How hard each cell pulls towards its neighbours: static, then waves, then spirals. Breakdowns loosen it in the stock default.</li>
+<li><strong>Spread</strong>: How different the cells' natural speeds are. Faster patches become pacemakers that send out rings; at 0 the field settles.</li>
+<li><strong>Noise</strong>: Random jolts to every phase. A little keeps new spirals forming; a lot dissolves the field into static.</li>
+<li><strong>Range</strong>: How far each cell reaches, from the 8 nearest cells up to 8 cells away: broad blobs and rings. With Twist, patches of order sit beside patches of chaos.</li>
+<li><strong>Twist</strong>: A lag in the pull: waves travel and spirals turn tighter; high Twist breaks them into turbulence. Surges on the bass in the stock default.</li>
+<li><strong>Entrain, Drive, Pulse Rate</strong>: Entrain pulls every cell towards the Drive phase (a little leaves islands of waves, a lot locks the frame into one colour). Drive is the clock the colours turn with; Pulse Rate adds a free-running turn on top, either way.</li>
+<li><strong>Kick, Kick Size, Reseed</strong>: Kick is a trigger (hard kicks in the stock default): each rise past the middle punches in a spiral core, a pair of cores or a scrambled patch. Reseed scrambles everything and draws new natural speeds.</li>
+<li><strong>Speed, Grid</strong>: Simulated time per second; a 128, 256 or 512 cell grid (finer grids make smaller waves).</li>
+<li><strong>View</strong>: <em>Phase</em> colours by phase; <em>Pulse</em> flashes each cell as its phase passes zero, like fireflies, tinted by its natural speed; <em>Defects</em> darkens where neighbours disagree (spiral cores and packed waves; black shows the layer below); <em>Contours</em> draws lines along the wave fronts.</li>
+<li><strong>Bands, Palette, Hue Offset, Saturation, Brightness</strong>: How many times the palette repeats around one turn, four palettes, and the usual colour controls.</li>
+</ul>
+<h3 id="metaballs-metaballs">Metaballs (<code>metaballs</code>)</h3>
+<p>Four to twelve balls on Lissajous orbits merge into one field.</p>
+<ul>
+<li><strong>Balls, Ball Size, Size Variance</strong>: How many, how big, and how different in size.</li>
+<li><strong>Style</strong>: Shaded blobs, iso-line contours, neon outlines or a gooey two-tone.</li>
+<li><strong>Orbit Speed, Orbit Spread, Merge, Softness</strong>: Motion and how readily the balls fuse.</li>
+</ul>
+<h3 id="superformula-superformula">Superformula (<code>superformula</code>)</h3>
+<p>One organic shape from the Gielis superformula (circle, polygon, star, flower, starfish, pinched blob), drawn as nested copies that grow out of the centre, each a little behind in time, so every change ripples outward. Light enough for integrated graphics.</p>
+<ul>
+<li><strong>Symmetry, Broken</strong>: The lobe count, 1 to 16. It sits on whole numbers and crossfades quickly between them, so an LFO steps it cleanly. With <strong>Broken</strong> on it runs free and the curve no longer closes: a half-finished lobe leaves a seam.</li>
+<li><strong>Spike, Pinch, Bulge, Link, Stretch</strong>: The shape. Spike goes from puffy to spiky, Pinch pulls the lobes in, Bulge squares them out; Pinch and Bulge both at 50% draw a circle. Link makes Bulge follow Pinch; Stretch skews each lobe.</li>
+<li><strong>Rings, Ring Spacing, Ring Lag, Flow Speed</strong>: How many copies (1 to 12), how far apart, how far behind in time each outer copy runs, and how fast they stream out of the centre (negative: into it).</li>
+<li><strong>Rotate Speed, Morph, Morph Speed</strong>: Spin, and how far and fast Spike, Pinch and Bulge wobble on their own.</li>
+<li><strong>Size, Thickness, Style</strong>: Size of the outer copy; width of the outline and glow; fill, outline or glow.</li>
+<li><strong>Palette, Hue Offset, Saturation, Brightness, Quality</strong>: As in Metaballs; Quality from 50% adds antialiasing.</li>
+</ul>
+<h3 id="superformula-3d-superformula_3d">Superformula 3D (<code>superformula_3d</code>)</h3>
+<p>The Gielis supershape: the superformula in three dimensions, one lit solid made from two superformulas, one around the equator and one from pole to pole. Spheres, cushions, crowns, urchins, gems, star fruit and twisted columns. GPU-heavy (gauge mark); the shape knobs have the same names as in Superformula, so a mapping carries over.</p>
+<ul>
+<li><strong>Symmetry, Tiers, Broken</strong>: Lobes around the equator (1 to 16) and from pole to pole (1 to 8). Both sit on whole numbers and crossfade quickly between them; with <strong>Broken</strong> on they run free and the surface shows its seams.</li>
+<li><strong>Spike, Pinch, Bulge, Link, Stretch</strong>: The shape, as in Superformula; Pinch and Bulge both at 50% make a sphere. Very spiky settings keep a small core so the shape never vanishes into needles.</li>
+<li><strong>Round Poles, Twist</strong>: Round Poles rounds the pole-to-pole profile (at 100% Tiers has no effect and only the equator is shaped); Twist turns the lobes with height.</li>
+<li><strong>Morph, Morph Speed, Rotate Speed</strong>: The exponents wobble on their own, the two directions out of step; the shape spins about its axis.</li>
+<li><strong>Orbit Speed, Tilt, Size</strong>: The camera circles the shape and looks from above (Tilt positive) or below; Size scales the shape.</li>
+<li><strong>Style, Thickness, Facets</strong>: Solid (lit, with a rim light whose strength is Thickness), Wire (glowing lines on the lobe tips, valleys and tier edges, Thickness wide) or Glass (see-through shells, clear face-on and bright at the edges; Thickness tints them). Facets goes from a smooth colour flow (0) to one colour per lobe (1).</li>
+<li><strong>Rings, Ring Spacing, Ring Lag, Flow Speed</strong> (Glass only): 1 to 4 nested shells, how far apart, how far behind in time each outer shell runs, and how fast they grow out of the centre (negative: into it), as in Superformula. Each shell is another ray march: 2 (the default) is comfortable on an RTX A2000, 3 or 4 take a full 60 fps frame on their own.</li>
+<li><strong>Palette, Hue Offset, Saturation, Brightness, Quality</strong>: As in Metaballs; Quality is the ray-march step budget (very spiky shapes need more; it costs more only where it is needed).</li>
+</ul>
+<h3 id="wave-ripples-wave_ripples">Wave Ripples (<code>wave_ripples</code>)</h3>
+<p>Interference of two to eight travelling circular waves from orbiting sources.</p>
+<ul>
+<li><strong>Sources, Layout</strong>: How many sources, arranged on Lissajous paths, one ring or two counter-rotating rings.</li>
+<li><strong>Wavelength, Wave Speed, Orbit Speed, Falloff</strong>: The wave and how the sources move.</li>
+<li><strong>Style</strong>: Shaded height field, banded contours, neon crests or a thin-film ramp.</li>
+</ul>
+<h3 id="aurora-ribbons-aurora_ribbons">Aurora Ribbons (<code>aurora_ribbons</code>)</h3>
+<p>Aurora borealis: three to six layered curtains over a faint starfield.</p>
+<ul>
+<li><strong>Ribbons, Curtain Height, Wave Amplitude, Wave Speed, Shimmer</strong>: Shape and motion of the curtains.</li>
+<li><strong>Sky Darkness, Horizon</strong>: The sky, and whether it is sky only, a mountain silhouette or a water reflection.</li>
+<li><strong>Quality</strong>: Noise octaves, 1 to 4.</li>
+</ul>
+<h3 id="isometric-voxels-isometric_voxels">Isometric Voxels (<code>isometric_voxels</code>)</h3>
+<p>A Q*bert-style isometric cube field with face shading.</p>
+<ul>
+<li><strong>Wave</strong>: Height pattern: ripple, noise or diagonal sweep.</li>
+<li><strong>Cell Size, Max Height, Wave Speed, Wave Scale</strong>: Cube size and the height wave.</li>
+<li><strong>Edge Width, Face Contrast</strong>: Line thickness and the shading difference between faces.</li>
+</ul>
+<h3 id="halftone-matrix-halftone_matrix">Halftone Matrix (<code>halftone_matrix</code>)</h3>
+<p>A moving pattern drawn as a grid of dots.</p>
+<ul>
+<li><strong>Pattern, Dot Style</strong>: Plasma, radial pulse, diagonal bands or noise, drawn as round dots, square LED pixels, line screens or a CMYK-style colour halftone.</li>
+<li><strong>Grid Density, Dot Sharpness, Pattern Speed, Pattern Scale, Grid Rotation, Contrast</strong>: The grid and the pattern.</li>
+</ul>
+<h3 id="kali-set-kali_set">Kali Set (<code>kali_set</code>)</h3>
+<p>A Kali-family inversion-fold fractal in the plane (z becomes |z| / (z . z) minus c), coloured by orbit traps, with the constant c orbiting.</p>
+<ul>
+<li><strong>Orbit Radius, Orbit Speed</strong>: How far and how fast c moves; it changes the whole shape.</li>
+<li><strong>Iterations, Quality, Twist Per Step, Trap Type, Trap Scale</strong>: Detail, per-step rotation and the colouring trap.</li>
+<li><strong>Zoom, Centre Drift</strong>: View.</li>
+</ul>
+<h3 id="girih-stars-girih_stars">Girih Stars (<code>girih_stars</code>)</h3>
+<p>Islamic star-and-polygon strapwork.</p>
+<ul>
+<li><strong>Star Points</strong>: 4, 6 or 8 points per star; this also picks the square, hexagonal or 4.8.8 lattice.</li>
+<li><strong>Style</strong>: Woven bands, thin lines, or coloured regions.</li>
+<li><strong>Tile Scale, Contact Angle, Angle Sweep, Morph Speed, Line Width, Interlace, Glow</strong>: Geometry and animation.</li>
+</ul>
+<h3 id="glitch-blocks-glitch_blocks">Glitch Blocks (<code>glitch_blocks</code>)</h3>
+<p>A glitch and datamosh look with no image input: block displacement, scanline offsets, tearing, RGB split, posterise and dropouts over a test pattern.</p>
+<ul>
+<li><strong>Base Pattern</strong>: Gradient bars, test-card bars, diagonal stripes or noise.</li>
+<li><strong>Glitch Intensity, Block Size, Glitch Rate, Tear Amount, Channel Split, Crush</strong>: The corruption. Changing Glitch Rate reshuffles the sequence.</li>
+</ul>
+<h3 id="voronoi-cells-voronoi_cells">Voronoi Cells (<code>voronoi_cells</code>)</h3>
+<p>Animated Worley cells.</p>
+<ul>
+<li><strong>Style</strong>: Flat cells, cracked-glass edges, distance rings or a faceted gem.</li>
+<li><strong>Shape</strong>: What "nearest" means, which sets the cell shape: four-point stars at 0, diamonds (taxicab distance) near 0.3, round cells at 0.55 (the default), squares (chessboard distance) at 1. It sweeps smoothly, so an LFO on it morphs the whole pattern. It replaces the old stepped Metric switch.</li>
+<li><strong>Weight</strong>: Gives each cell its own pull. At 0 every cell is equal; turned up, heavier cells push into their neighbours and the walls bend (a power diagram).</li>
+<li><strong>Cell Scale, Jitter, Speed, Edge Width, Edge Glow</strong>: How many cells, how irregular, how fast they move, and the walls.</li>
+<li><strong>Palette, Hue Offset, Saturation, Brightness, Quality</strong>: Four colourings and the usual colour controls; Quality adds antialiasing.</li>
+</ul>
+<h3 id="voronoi-dive-voronoi_dive">Voronoi Dive (<code>voronoi_dive</code>)</h3>
+<p>An endless zoom into Voronoi cells: inside every cell are more cells, forever. Three generations are on screen at once, and the camera falls toward the middle of one cell. Each new generation brings its own cells and its own idea of "nearest", so the shapes keep changing on the way down: round, taxicab diamonds, chessboard squares, stars, bare glowing cracks, or weighted cells with bent walls.</p>
+<ul>
+<li><strong>Sync, Dive Clock</strong>: With Sync on (the default), Dive Clock is the way through the current generation, 0 to 1, and every time it wraps back to 0 the dive moves on one generation. The stock default drives it with a rising ramp LFO (Triangle at slope 100%) every 4 bars, so a new generation lands on the bar line and a tempo change only changes the speed. Change the LFO's rate to 8 beats for 2 bars or 32 for 8 bars; a falling ramp (slope 0%) zooms out. Without an LFO, move Dive Clock by hand to fly in and out.</li>
+<li><strong>Dive Speed</strong>: With Sync off, the dive runs freely at this speed; negative zooms out, 0 holds.</li>
+<li><strong>Ease</strong>: 0 is a steady zoom; higher surges at the start of each generation (on the downbeat) and glides into the next.</li>
+<li><strong>Depth</strong>: How much smaller each generation is than its parent, from about 2 to 8 child cells across.</li>
+<li><strong>Rule, Shape, Weight</strong>: Rule Cycle walks the six shapes in turn, Random picks one per generation, Fixed uses Shape and Weight (as in Voronoi Cells) for every generation. Weight adds to the rule's own, so a kick on Weight works in every mode.</li>
+<li><strong>Style</strong>: Cells (coloured glass with dark leading), Cracks (dark glass, glowing cracks) or Facets (lit gems).</li>
+<li><strong>Cell Scale, Edge Width, Edge Glow, Spin, Jitter, Wobble</strong>: Cells across the screen, the walls (parents thicker than children), a twist from each generation to the next, how irregular the cells are and how fast they drift.</li>
+<li><strong>Hue Step, Palette, Hue Offset, Saturation, Brightness, Quality</strong>: Colour change per generation and the usual colour controls.</li>
+</ul>
+<p>Medium GPU cost (no gauge mark): about 15 to 21 ms a frame at 1080p on an Intel UHD at the defaults, more for star shapes; fine on a discrete GPU and at the web TV's size.</p>
+<h3 id="spectrogram-spectrogram">Spectrogram (<code>spectrogram</code>)</h3>
+<p>The sound itself, scrolling: time runs along one axis and frequency along the other, so you can read the kick, the bassline and every note as it passes.</p>
+<ul>
+<li><strong>Layout</strong>: Scroll (newest on the right), Rise (newest at the bottom), Ring (newest at the centre, flowing out) or Tunnel (newest at the rim, flowing in). <strong>Mirror</strong> puts the bass in the middle.</li>
+<li><strong>Scroll Speed</strong>: About 2 to 60 seconds of sound on screen. A slow scroll still catches every hit: each column keeps the loudest moment of its slice.</li>
+<li><strong>Log Scale, Range</strong>: Log Scale 1 gives every octave the same room, like a piano; 0 is the plain linear spectrum, where the bass is a thin strip. Range lowers the top frequency to zoom in on the bass and mids.</li>
+<li><strong>Tilt</strong>: Music gets quieter toward the highs, so a plain spectrum is mostly bass. Tilt lifts the highs and trims the bass (0 to 6 dB per octave around 1 kHz) so the whole axis lights up; about halfway is even for most music. Each point on the axis also adds up all the sound in its slice of frequencies, the way a studio analyser does, so the highs show their full strength.</li>
+<li><strong>Floor, Gain</strong>: The level shown as black, and the brightness. The spectrum is not auto-gained, so turn Gain up for a quiet input and Floor up to hide the background.</li>
+<li><strong>Age Fade, Palette, Hue Offset</strong>: Darker history, and Fire, Ice, Rainbow (by frequency) or Mono colours.</li>
+</ul>
+<h3 id="scope-scope">Scope (<code>scope</code>)</h3>
+<p>An oscilloscope in a feedback loop, in the spirit of classic music visualizers: the live waveform or spectrum is drawn as a glowing line or ring, and each frame the previous picture zooms, turns, warps and fades behind it, so the trace smears into tunnels, spirals and trails.</p>
+<ul>
+<li><strong>Trace</strong>: Wave Line, Wave Ring, Spectrum Line (mirrored above and below the centre) or Spectrum Ring. A steady tone stands still on the wave traces instead of sliding.</li>
+<li><strong>Amplitude, Smoothing, Thickness, Ring Size</strong>: The trace. Smoothing calms the waveform so cymbals don't fill it in.</li>
+<li><strong>Zoom, Rotation, Warp, Decay</strong>: The feedback, per second: positive Zoom flows outward, negative inward; low Decay leaves long trails.</li>
+<li><strong>Hue Speed, Hue Offset</strong>: The trace colour and how fast it cycles.</li>
+<li>The trails buffer is square, so on a widescreen output about half of its height is visible.</li>
+</ul>
+<h3 id="fractal-flame-fractal_flame-experimental">Fractal Flame (<code>fractal_flame</code>, experimental)</h3>
+<p><strong>Not in release builds for now.</strong> Where some of the variations came from is not settled, so the downloads leave the Fractal Flame out. Everything below describes a build made with <code>-Pflames=true</code> (see <code>docs/developer/flame_source.md</code>). Without it, there is no Fractal Flame source, no Flame rows in Preferences and no Import Flame item, and flame presets (Garden, imported flames) show ⚠ in the browser and won't load.</p>
+<p>A fractal-flame generator: millions of points are pushed through a handful of randomly chosen transforms (xforms), splatted into a density buffer and tone-mapped, which gives the feathered, glowing filaments the technique is known for. It is the one generator built around <strong>evolving</strong> a look rather than just tweaking it. The math follows Draves &amp; Reckase, "The Fractal Flame Algorithm" (credited in the licenses page, under Algorithm Credits).</p>
+<p><strong>The genome.</strong> A flame is up to six xforms (<code>X1</code>..<code>X6</code>) plus an optional final xform (<code>XF</code>). Each xform has a weight and colour, a <em>pre</em> and a <em>post</em> affine (rotate, scale, shear, move) and four variation slots. A variation is one of 98 shape functions: the paper's 49 (linear, sinusoidal, spherical, swirl, julia, blob, ...), 46 more (exp, log, the trigonometric and hyperbolic family, wedge, curve, bipolar, flux, ...), hemisphere, plusrecip and pre_blur (which blurs the point before the other variations act, so pair it with one); slots with parameters show them under variation-specific names. Every field is an ordinary parameter, so modulators, macros and MIDI/OSC learn work on all of them.</p>
+<p><strong>Editing.</strong> Open the deck's Edit row, SRC sub-tab. The tab strip has <strong>Look</strong> (camera, tone, quality), <strong>Mods</strong> (the performance handles below and <code>Mutation</code>), one tab per active xform and <strong>XF</strong>. <code>+ Xn</code> at the end reveals the next unused xform.</p>
+<ul>
+<li><strong>Units.</strong> Every flame control reads 0-100 or -100-100 (angles -180-180), like the bundled generators. The numbers are positions on the control's range, not the shader's own units: for the zoom-like controls (Zoom, Magnify, Exposure) 50 means "unchanged" (1x) and equal steps are equal ratios; for Breathe and Warp 50 is neutral too; scales and shears span -4x..4x, moves -10..10, Gamma 1-4, Decay 0-0.98, Softness 1-10 px, Sharpness 0.5-8, Toe 0-5, Brightness 0-4, xform and variation weights 0-2 and -4..4. Flame presets saved before this change (including Garden offspring and imported flames) read as different values and need re-importing or re-making.</li>
+<li><strong>Spin, Breathe, Warp, Drift</strong> (Mods): one parameter moves every xform at once: Spin adds to every rotation, Breathe scales every xform, Warp blends the non-linear variations up against linear, Drift offsets colour speed. The default macro knobs are <strong>ZOOM, SPIN, WARP, EVOLVE</strong>. EVOLVE sets <code>Mutation</code>, how far the next morph target drifts from the current flame (Breathe is no longer on a knob; bind it from the Edit row). ZOOM drives <strong>Magnify</strong> (Look tab, 0.25-4x, shown 0-100 with 50 = 1x), a zoom on top of the flame's own framing: <strong>Zoom</strong> and the centre belong to the genome and drift with the morph, so a knob on them would be overwritten while the deck morphs.</li>
+<li><strong>Decay</strong> keeps the density buffer between frames. 0 renders each frame clean; a Decay of about 0.75-0.9 (77-92 on the control) fills in fine filaments from few points and leaves soft trails. Brightness is normalised, so changing Decay changes smoothness, not brightness. <strong>Toe</strong> removes isolated single-hit speckle; <strong>Exposure</strong>, <strong>Brightness</strong>, <strong>Gamma</strong>, <strong>Vibrancy</strong> shape the tone map, <strong>Sharpness</strong> the falloff of each splat (see Softness for its size).</li>
+<li><strong>Softness</strong> is the size of each point in pixels (1-10 px, shown 0-100, default 22). Bigger points smooth a flame that has too few hits per pixel, such as a flame with a wide spread or a large deck; brightness is kept. Imported flames set it from the original's smoothing filter.</li>
+<li><strong>Smooth</strong> (0-1, default 0 = off) blurs the sparse parts of a flame and leaves dense parts sharp: where there are too few hits per pixel it falls back to a coarser, averaged version of the picture, so scattered dots merge into soft filaments while bright cores keep their detail. Total light is kept. It costs a little GPU time while above 0. Imported flames start at 50.</li>
+</ul>
+<p><strong>Evolving a look.</strong> The die beside the deck row makes a brand-new random genome and frames the camera on it. Blank, exploded, collapsed and fog-like candidates are rejected automatically and re-rolled. Next to the die, the <strong>R / M / P / B</strong> button picks how the <em>next</em> morph target is chosen, for the die and for the deck's Rand morph:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Strategy</th>
+<th style="text-align: left;">Next target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">R</td>
+<td style="text-align: left;">Random</td>
+<td style="text-align: left;">an unrelated new genome</td>
+</tr>
+<tr>
+<td style="text-align: left;">M</td>
+<td style="text-align: left;">Mutate (default)</td>
+<td style="text-align: left;">a drift away from the current genome; the <code>Mutation</code> parameter (Mods tab) sets the strength, so it can be modulated or put on a macro</td>
+</tr>
+<tr>
+<td style="text-align: left;">P</td>
+<td style="text-align: left;">Pool</td>
+<td style="text-align: left;">one of your kept offspring (the Garden)</td>
+</tr>
+<tr>
+<td style="text-align: left;">B</td>
+<td style="text-align: left;">Breed</td>
+<td style="text-align: left;">a cross of two Garden offspring (whole xforms from one parent or the other), then mutated</td>
+</tr>
+</tbody>
+</table>
+<p>The Garden starts with about 150 curated flames (<code>library/presets/garden/curated</code>, installed on first run; <em>Restore Factory Presets</em> brings back any you deleted), so Pool and Breed have stock from day one. Delete or add files there like any other. Pool and Breed fall back to Random/Mutate while the Garden is empty. They favour newer offspring (the newest is twice as likely as the oldest) and ones you starred in the Sources browser (three times as likely). Every new target brings its own framing, so the camera drifts along with the flame instead of staying where the first flame left it. The choice is saved with the preset when it is not the default.</p>
+<p><strong>Keep, Skip and the Garden.</strong> At the right end of the editor's tab strip, the star <strong>keeps</strong> what the deck is playing as a new <em>offspring</em> (in the middle of a morph it saves the nearer end, a real genome, not the blend; the preview image shows the blend): a normal preset in <code>library/presets/garden/</code> (<code>fractal-flame-0001.lsd</code>, ...) tagged <code>garden</code>, <code>gen:N</code> and <code>parent:&lt;name&gt;</code> for the offspring it was bred from, with a small preview image beside it. Offspring show up in Browse under <em>Saved presets &gt; garden</em>, hovering one shows its preview, and they can go into playlists and queues like any preset. <strong>Skip</strong> throws away the genome the morph is heading to and picks another with the current strategy (the picture jumps to the new target at the current morph position).</p>
+<p><strong>Quality and performance.</strong> <strong>Flame Quality</strong> (Low / Medium / High, <em>Preferences &gt; General</em>) sets how many points, drawing passes per frame and what sprite size every flame deck uses on this machine; cost is roughly proportional to points times passes. It is a per-machine setting, not saved in presets, so a flame looks the same, only smoother or rougher, on a slower or faster GPU. Low suits integrated graphics. Under <em>Preferences &gt; General</em>, <strong>Flame GPU Budget (ms)</strong> (default 3 ms per flame deck, 0 = off) lets the app lower the point count automatically when a deck runs over budget and win it back when there is room, with unchanged brightness, so a show holds its frame rate on integrated GPUs. the Flame Quality tier's point count stays the ceiling.</p>
+<p><strong>Transparency.</strong> Black is transparent: the tone-map pass writes premultiplied alpha that follows the brightest channel, so a flame deck over the BG deck (or any layer beneath it) lets the background show through wherever the flame is dark. Brighter filaments cover more of what is behind them.</p>
+<p><strong>Importing <code>.flame</code> files.</strong> In the Sources browser, the <code>...</code> menu has <strong>Import Flame...</strong>. Pick a flame genome (your own file) and every flame in it becomes a Fractal Flame preset in <code>library/presets/imported-flames/</code>. Xforms, affines, the final xform, up to three variations per xform and the camera come across. Variations Fractal Flame does not have (super_shape, lazysusan and mobius are the ones skipped for now; <code>linear3D</code> and <code>spherical3D</code> come in as their flat twins <code>linear</code> and <code>spherical</code>, and the notes say so), values beyond a parameter's range, the tone settings, and any 3D camera do not (the palette does come across and is saved inside the preset, so it stays portable); the preset's notes say what was dropped. Imported flames come in with Toe 0 (the original has no toe, and a toe wipes out a sparse flame), a Softness from the original's filter, Smooth 0.5, and Decay 0.85, because they were made for millions of samples and this generator draws far fewer; lower it for crisp, trail-free frames. Flames whose attractor spreads far beyond the view (rings2-1.flame is one) still look sparse on a large deck even with Smooth (raise it, or Softness, for a softer look): a flame's shape is exact, but its smoothness needs samples. They are a starting point: tune Exposure, Decay and Toe to taste, and breed or mutate them like any other.</p>
+<p>Fractal Flame is experimental: in a build that has it, it is listed with the other sources, but the web player can't play it yet.</p>
+<hr />
+<h2 id="deck-transform-source-parameters-src-tab">Deck Transform &amp; Source Parameters (SRC Tab)</h2>
+<p>Every deck has an <strong>SRC</strong> tab (in its Edit row) that combines the deck's framing with the active generator's own parameters:</p>
+<ul>
+<li><strong>Gain</strong>: the deck's opacity / intensity, before its level fader in the mixer. Its address is <code>Deck A/Gain</code> (and so on), so a MIDI, OSC or macro mapping to it keeps working whatever the deck plays. A preset, or a freshly picked source, sets its value.</li>
+<li><strong>Zoom</strong>: scales the image from 0.1× to 5.0× (2D sources only). At 1.0 the source fills the frame height exactly.</li>
+<li><strong>Rotate Z</strong>: rolls the image (2D sources only).</li>
+<li><strong>Generator parameters</strong>: all of the generator's own inputs, after the framing controls.</li>
+</ul>
+<p><strong>Native 3D sources</strong> (the raymarchers such as Gyroid Hyperspace, Icosa-H3, 4D Hyper-Slice and the fractals) frame themselves, so the deck's Zoom and Rotate Z are left out in favour of the generator's own camera (<code>Rotate X</code>, <code>Rotate Y</code>, <code>Rotate Z</code>, <code>Zoom</code>).</p>
+<p>To elevate any flat 2D source into 3D geometry (Tri-Axial, Cube Cage, Hex-Planar, or Tetrahedral Kaleidoscope), put the <strong>3D Elevation</strong> filter in any FX slot under the <strong>FX</strong> tab.</p>
+<hr />
+<h2 id="effect-slots-13">Effect Slots (1–3)</h2>
+<p>Each deck has a chain of three effect slots that run after the source, left to right: FX1 feeds FX2, which feeds FX3. Master FX is a fourth chain of three slots, applied to the final mix (see <a href="../performance_controls/">Performance Controls</a>).</p>
+<p>Any effect can go in any slot, but order matters: a blur before a kaleidoscope looks different from a kaleidoscope before a blur. Each slot has its own bypass toggle and Dry/Wet blend knob, and bypassed slots add zero overhead.</p>
+<p>In the Edit bay's <strong>FX</strong> tab the slots form an accordion: one slot's parameters are open at a time, and opening another collapses the first. Collapsed slots still show their effect and Dry/Wet percentage, and the chain Wet/Dry stays at the top. The <strong>Chain Macro</strong> section (Super Knob and Metaknobs) has its own chevron, so you can fold it away when you're editing slot parameters.</p>
+<hr />
+<h2 id="feedback">Feedback</h2>
+<p>Feedback is an effect like any other: put <strong>Feedback</strong> in any slot to feed each frame back into the next render. This is what creates the liquid trails, echo tunnels, and smeared colour effects that give Liquid LSD its name. Where it sits in the chain decides what gets trailed: the effects before it are fed back with the image, the effects after it process the trails.</p>
+<p>Its main parameters:</p>
+<ul>
+<li><strong>Decay</strong> — How quickly the trail fades. Higher values = longer trails.</li>
+<li><strong>Gain</strong> — Amplifies the feedback signal. Push it high for glowing, blooming trails.</li>
+<li><strong>Zoom</strong> — Scales the feedback frame slightly each cycle, creating zoom-in or zoom-out tunnel effects.</li>
+<li><strong>Rotate</strong> — Rotates the feedback frame each cycle. Combine with Zoom for spiral tunnels.</li>
+<li><strong>Hue Shift</strong> — Rotates the hue of the feedback frame each cycle.</li>
+<li><strong>Blur</strong> — Softens the feedback trail.</li>
+<li><strong>Chromatic Aberration</strong> — Separates RGB channels in the feedback trail for prismatic fringing.</li>
+<li><strong>Kaleidoscope Segments</strong> — Mirrors the feedback frame into segments each cycle.</li>
+<li><strong>Blend Mode</strong> — How the fed-back frame combines with the new one.</li>
+</ul>
+<p>Feedback is one of the most expressive parts of the system. It rewards experimentation.</p>
+<hr />
+<h2 id="wallpaper">Wallpaper</h2>
+<p><strong>Wallpaper</strong> tiles a window of the picture across the whole screen, using any of the 17 wallpaper groups: the 17 ways a pattern can repeat on a flat surface. Where Kaleidoscope folds the picture around one centre, Wallpaper repeats it endlessly in every direction.</p>
+<ul>
+<li><strong>Group</strong> — Which of the 17 groups, named in the standard crystallographic notation with a hint. They run from the plain to the busiest: slanted cells (<em>p1</em>, <em>p2</em>), rectangular cells with mirrors and glides (<em>pm</em> to <em>cmm</em>; a glide is a flip plus a half-cell slide), square cells with quarter turns (<em>p4</em>, <em>p4m</em>, <em>p4g</em>) and hexagonal cells with third and sixth turns (<em>p3</em> to <em>p6m</em>, the last a full hexagonal kaleidoscope). Each roll picks a new one.</li>
+<li><strong>Scale</strong> — How many cells fit on the screen, from about 2 to 32 high. The Metaknob drives it, and the kick punches it in.</li>
+<li><strong>Rotation</strong> — Turns the whole wallpaper.</li>
+<li><strong>Offset X / Y</strong> — Slides the wallpaper. The stock setting drifts it sideways over 32 beats.</li>
+<li><strong>Source X / Y</strong> and <strong>Source Size</strong> — Which part of the picture fills a cell, and how much of it. These change the look the most: move them across the picture to find different patterns in the same source.</li>
+<li><strong>Cell Shape</strong> — Leans the slanted cells (<em>p1</em>, <em>p2</em>) or stretches the rectangular ones (<em>pm</em> to <em>cmm</em>). Square and hexagonal groups ignore it.</li>
+</ul>
+<p>The <strong>wallpaper</strong> factory chain runs it on its own, rolling a new group each time it loads.</p>
+<hr />
+<h2 id="gasket">Gasket</h2>
+<p><strong>Gasket</strong> folds the picture through mirrors and a mirroring circle, over and over, until it fills a disk with tiles that shrink without end toward the rim: a Poincaré-disk tiling. Where Kaleidoscope folds the picture around one centre and Wallpaper repeats it on a flat grid, Gasket packs it into circles within circles. The <strong>Hyperbolic Tiling</strong> source draws the same kind of tiling as coloured tiles; Gasket fills it with whatever comes before it in the chain.</p>
+<ul>
+<li><strong>Tile Sides / Tiles Per Vertex</strong> — The tiling: tiles with 3 to 8 sides, 3 to 8 of them meeting at each corner. Only pairs that curve enough tile the disk; for the others Tiles Per Vertex is raised to the nearest one that does (3 sides needs at least 7, 4 sides at least 5, 5 or 6 sides at least 4). Each roll picks a new pair.</li>
+<li><strong>Bend</strong> — At 50% the tiling is exact. Higher pushes the mirroring circle out: the tiles pinch and fewer copies fill the frame, until near 100% only a few bulging ones are left. Lower pulls it in and the tiles crowd toward the centre, overlapping. The stock setting breathes in and out of the exact tiling over four bars.</li>
+<li><strong>Twist</strong> — Turns the plane a little at every fold, so the tiling breaks into spiralling shards.</li>
+<li><strong>Depth</strong> — How many times a point may be folded, 4 to 32. Lower leaves the outer rings plain.</li>
+<li><strong>Zoom</strong> — Frames the disk; at 50% it fills the screen height. The Metaknob drives it, and the kick punches it in.</li>
+<li><strong>Drift</strong> — Slides the view through the tiling: tiles flow out of one side of the rim and in at the other. The stock setting glides there and back over 64 beats.</li>
+<li><strong>Rotation / Spin Speed</strong> — Turns the disk, or keeps it turning.</li>
+<li><strong>Center X / Y</strong> — Moves the disk on the screen.</li>
+<li><strong>Source X / Y</strong> and <strong>Source Size</strong> — Which part of the picture fills a tile, and how much of it. Move them across the picture to find different patterns in the same source.</li>
+<li><strong>Depth Shade</strong> — Darkens each deeper ring of tiles.</li>
+</ul>
+<p>Outside the disk the picture is mirrored in the rim. Tiles too small to see near the rim fade to the picture's average colour instead of shimmering. The <strong>gasket</strong> factory chain runs it on its own, rolling a new tiling each time it loads.</p>
+<hr />
+<h2 id="loading-your-own-isf-shaders">Loading Your Own ISF Shaders</h2>
+<p>Liquid LSD uses the standard <strong>Interactive Shader Format (ISF v2.0)</strong> for custom generators, effects, and transitions. Any ISF shader from <a href="https://editor.isf.video">editor.isf.video</a> or similar sources will load directly into the app.</p>
+<h3 id="where-to-put-your-shaders">Where to put your shaders</h3>
+<p>Drop <code>.fs</code> (and optional <code>.vs</code>) shader files into the right folder:</p>
+<ul>
+<li><strong>Generators</strong> → <code>library/sources/</code> (or your system's standard ISF directory)</li>
+<li><strong>Post-processing effects</strong> → <code>library/filters/</code></li>
+<li><strong>Mixer transitions</strong> → <code>library/transitions/</code></li>
+</ul>
+<p>The app reads the ISF JSON header inside each shader file, automatically lists its parameters in the deck's SRC tab, and makes every one of them available to modulators, macros and MIDI/OSC learn. No configuration required.</p>
+<h3 id="audio-in-your-shaders">Audio in your shaders</h3>
+<p>Shaders can read the live audio through the <code>audioFFT</code> sampler (Shadertoy-style <code>iChannel0</code> is the same texture), a 512x2 single-channel texture. Row 0 (<code>y = 0.25</code>) is the spectrum: 512 bins from 0 Hz to half the sample rate, 0 to 1 on a decibel scale (full scale is 1, -80 dB is 0), with a quick decay so bars fall smoothly. Row 1 (<code>y = 0.75</code>) is the waveform, centred on 0.5. Example: <code>float level = texture(audioFFT, vec2(pow(uv.x, 2.0), 0.25)).r;</code> gives a bar height with more resolution at the low end.</p>
+<p>ISF shaders written for other hosts can instead declare their own audio inputs, as the ISF spec describes: an input of <code>"TYPE": "audioFFT"</code> gets the spectrum and <code>"TYPE": "audio"</code> gets the waveform, each as a 512x1 image under whatever name the shader gives it. The audio visualizers from the official ISF collection (FFT Spectrogram, Radial Spectrogram, FFT Color Lines, FFT Filled Waveform, Audio Waveform Shape) run as they are, and the stock Spectrogram and Scope use these inputs too. The web TV provides the same textures, so these shaders also run there. The audio is mono, so a shader's stereo mode shows the same signal on both sides.</p>
+<p>Mouse uniforms (<code>iMouse</code>, <code>u_mouse</code>, <code>mouse</code>) always read the centre of the frame with no click: the app's cursor is you working the controls, so it never steers the picture.</p>
+<h3 id="naming-and-3d-sources">Naming and 3D sources</h3>
+<p>A shader's file name (without <code>.fs</code>) is its id, which presets use to find it. Two shaders with the same file name can't both load: the first one found wins and the other is skipped with a warning in the log, so rename one of them. This includes a shader named like a bundled one (<code>metaballs.fs</code>).</p>
+<p>A shader that frames itself in 3D can add <code>"is3D": true</code> to its ISF header, so the deck's 2D Zoom and Rotate Z are hidden. Inputs named <code>RotateX</code> and <code>RotateY</code> (or <code>Rotate X</code> and <code>Rotate Y</code>) count as 3D too. Deck Zoom and Rotate Z act through <code>isf_FragNormCoord</code>, so a 2D shader that computes its coordinates from <code>gl_FragCoord</code> alone won't zoom or rotate with them.</p>
+<h3 id="marking-a-shader-as-gpu-intensive">Marking a shader as GPU-intensive</h3>
+<p>Heavy shaders (raymarchers, fractal folds with many iterations) can run slowly on integrated graphics. To warn users, add an optional <code>LSD_COST</code> key to the ISF header: <code>1</code> light, <code>2</code> medium, <code>3</code> heavy.</p>
+<pre><code class="language-json">&quot;LSD_COST&quot;: 3,
+</code></pre>
+<p>Shaders declared <code>3</code> show a gauge mark in the browser, and their tooltip says they may run slowly on integrated graphics. The bundled raymarchers and fractals are all declared <code>3</code>. Other ISF programs ignore the key. If a shader is slow, lowering iteration or step-count parameters helps more than anything else.</p>
+<h3 id="speeds-integrate-dont-multiply-by-time">Speeds: integrate, don't multiply by TIME</h3>
+<p>If a shader moves with <code>TIME * Speed</code>, every change of Speed moves the picture by <code>TIME</code> times the change, and <code>TIME</code> keeps growing while the app runs: an hour into a set, an LFO or the music on Speed makes the picture jump every frame. Declare the speed as a phase instead and Liquid LSD adds it up frame by frame:</p>
+<pre><code class="language-json">&quot;LSD_PHASES&quot;: { &quot;FlightPhase&quot;: [&quot;FlightSpeed&quot;] },
+</code></pre>
+<p>Then use <code>FlightPhase</code> where you had <code>TIME * FlightSpeed</code>. Each phase is a <code>float</code> uniform; list two inputs (<code>["Speed", "Shear"]</code>) when one scales the other. Changing the speed now only changes how fast things move. Other ISF programs ignore the key and leave the phase at 0, so the shader stands still there. All bundled sources and effects work this way.</p>
+<h3 id="standard-isf-search-paths">Standard ISF search paths</h3>
+<p>Liquid LSD also scans these locations at startup:</p>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Path</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>macOS</td>
+<td><code>/Library/Graphics/ISF/</code> and <code>~/Library/Graphics/ISF/</code></td>
+</tr>
+<tr>
+<td>Windows</td>
+<td><code>C:\ProgramData\ISF\</code> and <code>%LOCALAPPDATA%\ISF\</code></td>
+</tr>
+<tr>
+<td>Linux</td>
+<td><code>/usr/share/isf/</code>, <code>/usr/local/share/isf/</code>, and <code>~/.local/share/isf/</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="adding-custom-folders">Adding custom folders</h3>
+<p>Go to <strong>Preferences → Shader Locations</strong> to add any folder at runtime — handy for USB drives or git repos full of shaders. The status column shows whether each folder is active, missing (e.g. a USB stick that's not plugged in), or unreadable. Hit <strong>Rescan Now</strong> to pick up new files without restarting.</p>
+<h3 id="adding-shaders-while-the-app-runs">Adding shaders while the app runs</h3>
+<p>New shader files are picked up by <strong>Rescan Now</strong> (Preferences → Shader Locations). A shader that's already loaded keeps the version it started with until you restart the app; editing it on disk doesn't change what plays. A generator that fails to compile shows a red checkerboard; Browse marks it ⚠ <em>failed to compile</em>, and hovering it shows the first compiler error (the full one is in the log).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.expand", "search.highlight", "search.share"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

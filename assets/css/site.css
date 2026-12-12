@@ -1,0 +1,65 @@
+/* liquid-lsd.greenjon.com theme: dark like the app, with LSD violet, mint highlights and orange download buttons.
+   The layout is greenjon-web's kit/base.css (assets/kit/base.css); this file sets its colors and adds Liquid LSD's
+   own sections: the badge and tech pills, "See it in action", the download tiles and the click-to-load players.
+   tour.css (the tour page) uses these variables too. */
+:root {
+  --bg: #0f141d;
+  --panel: #182031;
+  --line: #2b3550;
+  --text: #eef1f8;
+  --muted: #a6aec2;
+  --accent: #9b8cff;
+  --accent-hi: #9bf3d1;
+  --on-accent: #0f141d;
+  --orange: #e0803a;
+  --orange-hi: #f29a55;
+  --radius: 18px;
+  color-scheme: dark;
+}
+.mint { color: var(--accent-hi); }
+
+.btn-primary { background: var(--orange); border-color: var(--orange); color: var(--on-accent); }
+.btn-primary:hover { background: var(--orange-hi); border-color: var(--orange-hi); color: var(--on-accent); }
+.nav-cta { background: var(--orange); }
+
+/* Hero */
+.hero h1 { font-size: clamp(3rem, 9vw, 5.5rem); letter-spacing: 0.02em; text-transform: uppercase; }
+.badge { display: inline-flex; align-items: center; gap: 8px; font-size: 0.85rem; font-weight: 700; color: var(--text);
+  background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 4px 14px; margin-bottom: 20px; }
+.badge-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
+.pills { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 28px; }
+.pills span { font-size: 0.85rem; font-weight: 600; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+
+.card-icon { font-size: 1.6rem; line-height: 1; margin-bottom: 10px; }
+
+/* See it in action (landing) and click-to-load players */
+.video-facade { position: relative; aspect-ratio: 16 / 9; background: #000 center / cover no-repeat; border-radius: var(--radius); overflow: hidden; }
+.video-facade video { width: 100%; height: 100%; display: block; }
+.video-facade-play { position: absolute; inset: 0; width: 100%; border: 0; background: rgba(0, 0, 0, 0.3); color: #fff;
+  font: 700 1.25rem var(--font); cursor: pointer; display: flex; align-items: center; justify-content: center; gap: .75rem; transition: background .2s ease; }
+.video-facade-play:hover, .video-facade-play:focus-visible { background: rgba(0, 0, 0, 0.1); outline: none; }
+.video-facade-play span { display: inline-flex; align-items: center; justify-content: center; width: 4rem; height: 4rem;
+  border-radius: 50%; background: var(--orange); color: var(--on-accent); font-size: 1.4rem; }
+.action-player { max-width: 1120px; margin: 0 auto 2rem; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.action-player .video-facade { border-radius: 0; }
+.action-card { display: flex; flex-direction: column; padding: 0; overflow: hidden; color: var(--text); text-decoration: none;
+  transition: transform .2s ease; }
+.action-card:hover { transform: translateY(-3px); color: var(--text); }
+.action-card video { width: 100%; aspect-ratio: 16 / 9; background: #000; display: block; object-fit: cover; }
+.action-card-body { padding: 1rem 1.25rem 1.25rem; font-size: .95rem; line-height: 1.5; color: var(--muted); }
+.action-card-body strong { display: block; font-size: 1.1rem; color: var(--accent); margin-bottom: .25rem; }
+.action-cta { text-align: center; margin-top: 2.5rem; }
+
+/* Download */
+.download-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin: 24px 0 8px; }
+.download-tile { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 16px 10px; border-radius: 14px;
+  border: 2px solid var(--line); background: var(--bg); color: var(--text); text-decoration: none; }
+.download-tile span { color: var(--muted); font-size: 0.9rem; }
+.download-tile:hover { border-color: var(--accent); color: var(--text); }
+.download-tile.recommended { background: var(--orange); border-color: var(--orange); color: var(--on-accent); }
+.download-tile.recommended span { color: var(--on-accent); }
+.doc-link { font-weight: 600; }
+
+@media (max-width: 640px) {
+  .site-nav a:nth-child(1), .site-nav a:nth-child(2), .site-nav a:nth-child(4) { display: none; }  /* keep Docs and Download */
+}
